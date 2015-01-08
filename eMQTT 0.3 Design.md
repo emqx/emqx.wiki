@@ -33,3 +33,7 @@ auth backend: Redis, MySQL, Mnesia
 ## Authorization
 
 authorization based ClientId, Username, Sub|Pub, Topic
+
+## Cluster
+
+## Bridge
