@@ -13,7 +13,7 @@ $SYS/broker/#
 Topic                 | Description
 ----------------------|------------
 $SYS/broker/version   | Broker Version
-$SYS/broker/uptime    | Uptime
+$SYS/broker/uptime    | Broker Uptime
 
 
 ## Client Topics
