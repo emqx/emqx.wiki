@@ -40,7 +40,7 @@ Topic                        | Description
 $SYS/broker/packets/received | Packets received
 $SYS/broker/packets/sent     | Packets sent
 
-### Packets sent and received
+### Messages sent and received
 
 Topic                        | Description
 -----------------------------|-------------------
