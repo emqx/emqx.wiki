@@ -14,6 +14,7 @@ Topic                 | Description
 ----------------------|------------
 $SYS/broker/version   | Broker Version
 $SYS/broker/uptime    | Broker Uptime
+$SYS/broker/timestamp | Current Time on the broker
 
 
 ## Client Topics
@@ -22,6 +23,14 @@ Topic                           | Description
 --------------------------------|------------
 $SYS/broker/clients/connected   | Client Connected
 $SYS/broker/clients/disconnected| Client Disconnected
+$SYS/broker/clients/total | total count of connected clients
+$SYS/broker/clients/maximum | max active clients connected in the same time
+
+## Subscriber Topic
+
+Topic                           | Description
+--------------------------------|------------
+$SYS/broker/subscribers/total   | Total Subscribers
 
 
 ## Metrics Topics
@@ -30,8 +39,8 @@ $SYS/broker/clients/disconnected| Client Disconnected
 
 Topic                      | Description
 ---------------------------|------------
-$SYS/broker/bytes/received | Bytes Received
-$SYS/broker/bytes/sent     | Bytes Sent
+$SYS/broker/bytes/received | Bytes Received since broker started
+$SYS/broker/bytes/sent     | Bytes Sent since the broker started
 
 ### Packets sent and received
 
@@ -50,4 +59,12 @@ $SYS/broker/messages/retained| Messages Retained
 $SYS/broker/messages/stored  | Messages Stored
 $SYS/broker/messages/dropped | Messages Dropped
 
+## Load Topics
 
+TODO 
+$SYS/broker/load
+
+
+## Sys Interval
+
+sys_interval: 1 minute defualt
