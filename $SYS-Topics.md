@@ -1,12 +1,20 @@
-# $SYS Topics
+# $SYS Topics of broker
+
 
 ## Overview
 
-$SYS Topics started with:
+For eMQTT is clusterable, $SYS Topics of broker is started with:
+
 ```
-$SYS/broker/#
+$SYS/brokers/${node}
 ```
 
+${node} is one erlang node of clustered brokers. For example:
+
+```
+$SYS/brokers/emqtt@host1/version
+$SYS/brokers/emqtt@host2/version
+```
 
 ## Broker Topics
 
