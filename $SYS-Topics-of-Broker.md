@@ -24,6 +24,7 @@ $SYS/brokers          | Broker nodes
 $SYS/brokers/${node}/version   | Broker Version
 $SYS/brokers/${node}/uptime    | Broker Uptime
 $SYS/brokers/${node}/timestamp | Current Time on the broker
+$SYS/brokers/${node}/description    | Broker Description
 
 
 ## Client Topics
