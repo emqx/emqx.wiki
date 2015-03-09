@@ -31,8 +31,6 @@ $SYS/brokers/${node}/description    | Broker Description
 
 Topic                           | Description
 --------------------------------|------------
-$SYS/brokers/${node}/clients/connected   | Client Connected
-$SYS/brokers/${node}/clients/disconnected| Client Disconnected
 $SYS/brokers/${node}/clients/total | total count of connected clients
 $SYS/brokers/${node}/clients/maximum | max active clients connected in the same time
 
