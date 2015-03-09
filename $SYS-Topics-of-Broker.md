@@ -18,75 +18,68 @@ $SYS/brokers/emqtt@host2/version
 
 ## Broker Topics
 
-Topic                 | Description
-----------------------|------------
-$SYS/brokers          | Broker nodes
+Topic                          | Description
+-------------------------------|------------
+$SYS/brokers                   | Broker nodes
 $SYS/brokers/${node}/version   | Broker Version
 $SYS/brokers/${node}/uptime    | Broker Uptime
-$SYS/brokers/${node}/datetime | Broker DateTime
-$SYS/brokers/${node}/description    | Broker Description
+$SYS/brokers/${node}/datetime  | Broker DateTime
+$SYS/brokers/${node}/sysdescr  | Broker Description
 
 
 ## Client Topics
 
-Topic                           | Description
---------------------------------|------------
-$SYS/brokers/${node}/clients/total | total count of connected clients
-$SYS/brokers/${node}/clients/maximum | max active clients connected in the same time
+Topic                                | Description
+-------------------------------------|------------
+$SYS/brokers/${node}/clients/count   | count of current connected clients
+$SYS/brokers/${node}/clients/max     | max connected clients in the same time
 
-## Subscriber Topics of Broker
+## Subscriber Topics
 
-Topic                           | Description
---------------------------------|------------
-$SYS/brokers/${node}/subscribers/total   | Total Subscribers
+Topic                                  | Description
+---------------------------------------|------------
+$SYS/brokers/${node}/subscribers/count | count of current subscribers
+$SYS/brokers/${node}/subscribers/max   | max number of subscribers
+$SYS/brokers/${node}/topics/count      | count of current topics
 
+## Bytes sent and received
 
-## Bytes sent and received of Broker
+Topic                               | Description
+------------------------------------|------------
+$SYS/brokers/${node}/bytes/received | MQTT Bytes Received since broker started
+$SYS/brokers/${node}/bytes/sent     | MQTT Bytes Sent since the broker started
 
-Topic                      | Description
----------------------------|------------
-$SYS/brokers/${node}/bytes/received | Bytes Received since broker started
-$SYS/brokers/${node}/bytes/sent     | Bytes Sent since the broker started
-
-## Packets sent and received of Broker
+## Packets sent and received
  
-Topic                        | Description
------------------------------|------------
-$SYS/brokers/${node}/packets/received | Packets received
-$SYS/brokers/${node}/packets/sent     | Packets sent
-$SYS/brokers/${node}/packets/connect  | CONNECT Packet received
-$SYS/brokers/${node}/packets/connack  | CONNACK Packet sent
-$SYS/brokers/${node}/packets/publish/received | PUBLISH packets received
-$SYS/brokers/${node}/packets/publish/sent | PUBLISH packets sent
+Topic                                         | Description
+----------------------------------------------|------------
+$SYS/brokers/${node}/packets/received         | MQTT Packets received
+$SYS/brokers/${node}/packets/sent             | MQTT Packets sent
+$SYS/brokers/${node}/packets/connect          | MQTT CONNECT Packet received
+$SYS/brokers/${node}/packets/connack          | MQTT CONNACK Packet sent
+$SYS/brokers/${node}/packets/publish/received | MQTT PUBLISH packets received
+$SYS/brokers/${node}/packets/publish/sent     | MQTT PUBLISH packets sent
+$SYS/brokers/${node}/packets/subscribe        | MQTT SUBSCRIBE Packets received
+$SYS/brokers/${node}/packets/suback           | MQTT SUBACK packets sent
+$SYS/brokers/${node}/packets/unsubscribe      | MQTT UNSUBSCRIBE Packets received
+$SYS/brokers/${node}/packets/unsuback         | MQTT UNSUBACK Packets sent
+$SYS/brokers/${node}/packets/pingreq          | MQTT PINGREQ packets received
+$SYS/brokers/${node}/packets/pingresp         | MQTT PINGRESP Packets sent
+$SYS/brokers/${node}/packets/disconnect       | MQTT DISCONNECT Packets received
 
-$SYS/brokers/${node}/packets/PUBACK,       4).   %% Publish acknowledgment
-$SYS/brokers/${node}/packets/PUBREC,       5).   %% Publish received (assured delivery part 1)
-$SYS/brokers/${node}/packets/PUBREL,       6).   %% Publish release (assured delivery part 2)
-$SYS/brokers/${node}/packets/PUBCOMP,      7).   %% Publish complete (assured delivery part 3)
+## Messages sent and received
 
-$SYS/brokers/${node}/packets/subscribe | SUBSCRIBE Packets received
-$SYS/brokers/${node}/packets/suback    | SUBACK packets sent
-$SYS/brokers/${node}/packets/unsubscribe | UNSUBSCRIBE Packets received
-$SYS/brokers/${node}/packets/unsuback   | UNSUBACK Packets sent
-$SYS/brokers/${node}/packets/pingreq    | PINGREQ packets received
-$SYS/brokers/${node}/packets/pingresp   | PINGRESP Packets sent
-$SYS/brokers/${node}/packets/disconnect | DISCONNECT Packets received
+Topic                                  | Description
+---------------------------------------|-------------------
+$SYS/brokers/${node}/messages/received | Messages Received
+$SYS/brokers/${node}/messages/sent     | Messages Sent
+$SYS/brokers/${node}/messages/retained | Messages Retained
+$SYS/brokers/${node}/messages/stored   | TODO: Messages Stored
+$SYS/brokers/${node}/messages/dropped  | Messages Dropped
 
-## Messages sent and received of broker
+## VM Load Topics
 
-Topic                        | Description
------------------------------|-------------------
-$SYS/brokers/${node}/messages/received| Messages Received
-$SYS/brokers/${node}/messages/sent    | Messages Sent
-$SYS/brokers/${node}/messages/retained| Messages Retained
-$SYS/brokers/${node}/messages/stored  | Messages Stored
-$SYS/brokers/${node}/messages/dropped | Messages Dropped
-
-## Load Topics
-
-TODO 
-$SYS/brokers/${node}/load
-
+TODO...
 
 ## Sys Interval
 
