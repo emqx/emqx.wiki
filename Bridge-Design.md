@@ -16,3 +16,10 @@ emqttd_bridge_sup:start_bridge(Node, LocalSubTopic, RemotePubTopic)
 emqttd_bridge_sup:start_bridge(Node, LocalSubTopic, RemotePubTopic, QoS)
 ```
 
+## Options
+
+1. cache messages when bridged node down?
+2. shutdown bridge when remote down?
+3. auto reconnect with remote node?
+
+will not support in 0.4.1...
