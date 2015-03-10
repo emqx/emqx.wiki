@@ -23,3 +23,11 @@ emqttd_bridge_sup:start_bridge(Node, LocalSubTopic, RemotePubTopic, QoS)
 3. auto reconnect with remote node?
 
 will not support in 0.4.1...
+
+## TODO: Round Robbin Bridge??
+
+--->Bridge Group --> Bridge ->
+                 --> Bridge ->
+                 --> Bridge ->
+                 --> Bridge ->
+                 .......
