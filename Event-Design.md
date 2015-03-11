@@ -13,6 +13,7 @@ emqttd_event:notify({unsubscribed, ClientId, [Topic]})
 ## SYS Topics
 
 $SYS/brokers/emqttd@127.0.0.1/clients/akakakkadkdk/connected
+
 $SYS/brokers/emqttd@127.0.0.1/clients/akakakkadkdk/disconnected
 
 
