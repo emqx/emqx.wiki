@@ -11,19 +11,33 @@ Pub -----> Broker1 ---Foward--> Broker2 --Forward-->Broker3 -> Sub
 ## API
 
 ```erlang
-emqttd_bridge_sup:start_bridge(Node, PubSubTopic)
-emqttd_bridge_sup:start_bridge(Node, LocalSubTopic, RemotePubTopic)
-emqttd_bridge_sup:start_bridge(Node, LocalSubTopic, RemotePubTopic, QoS)
+emqttd_bridge_sup:start_bridge(Node, SubTopic)
+
+emqttd_bridge_sup:start_bridge(Node, SubTopic, Options)
 ```
 
 ## Options
+
+```
+-type option()  :: {max_queue_len, pos_integer()} |
+                   {qos, mqtt_qos()} |
+                   {topic_suffix, binary()} |
+                   {topic_prefix, binary()} |
+                   {ping_down_interval, pos_integer()}.
+```
+
+Option        |     Type        |  Description
+--------------|-----------------|---------------
+max_queue_len | pos_integer()   | max cache queue length(TODO: still not work)
+qos           | mqtt_qos()      | reset qos
+topic_suffix  | binary()        | topic suffix when forwarding message
+topic_prefix  | binary()        | topic prefix when forwarding message 
+ping_down_interval | pos_integer() | ping interval when bridge node down
 
 1. cache messages when bridged node down?
 2. shutdown bridge when remote down?
 3. auto reconnect with remote node?
 4. RemoteTopicPrefix??? 
-
-will not support in 0.4.1...
 
 ## TODO: Round Robbin Bridge??
 
@@ -32,3 +46,4 @@ will not support in 0.4.1...
                  --> Bridge ->
                  --> Bridge ->
                  .......
+
