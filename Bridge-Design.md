@@ -39,6 +39,18 @@ ping_down_interval | pos_integer() | ping interval when bridge node down
 3. auto reconnect with remote node?
 4. RemoteTopicPrefix??? 
 
+## Admin Commands
+
+```sh
+#query bridges
+./bin/emqttd_ctl bridges
+
+#start bridge                       
+./bin/emqttd_ctl start_bridge <Node> <Topic>
+
+#stop bridge    
+./bin/emqttd_ctl stop_bridge <Node> <Topic>
+```
 ## TODO: Round Robbin Bridge??
 
 --->Bridge Group --> Bridge ->
@@ -46,4 +58,3 @@ ping_down_interval | pos_integer() | ping interval when bridge node down
                  --> Bridge ->
                  --> Bridge ->
                  .......
-
