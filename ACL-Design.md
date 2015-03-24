@@ -11,9 +11,13 @@ A MQTT User identified by: Peername, ClientId and Username.
 allow | deny Who subscribe | publish Topic
 
 Who         :: all | ClientId | {client, ClientId} | {peername, IpAddr} | {username, Username}
+
 ClientId    :: string() | {regexp, RegExp}
+
 IpAddr      :: string() | inet:ip_address()
+
 Username    :: string() | {regexp, RegExp}
+
 RegExp      :: string()
 
 Topic       :: all | string()
