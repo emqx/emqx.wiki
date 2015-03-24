@@ -6,12 +6,22 @@ A MQTT User identified by: Peername, ClientId and Username.
 
 ## Access Rule
 
-Pattern: allow | deny Who subscribe | publish Topic | all
+### Pattern
 
-Examples:
+allow | deny Who subscribe | publish Topic
+
+Who         :: all | ClientId | {client, ClientId} | {peername, IpAddr} | {username, Username}
+ClientId    :: string() | {regexp, RegExp}
+IpAddr      :: string() | inet:ip_address()
+Username    :: string() | {regexp, RegExp}
+RegExp      :: string()
+
+Topic       :: all | string()
+
+### Examples
 
 ```
-allow {clientid, {regexp, "abcd"}} subscribe "anna"
+allow {clientid, {regexp, "^client_*"}} subscribe "anna"
 deny  {clientid, "xxxx"} publish "#"
 allow {clientid, "abcd"} publish "#"
 allow {peername, "127.0.0.1"} subscribe "$SYS/#"
@@ -22,4 +32,20 @@ allow all subscribe all
 deny  all subscribe all
 allow all
 deny all
+```
+
+## Access API
+
+Defined in emqttd_acl.erl:
+
+```
+-spec check(PubSub :: publish | subscribe, MqttUser :: mqtt_user(), Topic :: binary()) -> ok | refused.
+emqttd_acl:check(PubSub, MqttUser, Topic).
+
+-spec allow(PubSub :: subscribe | publish, MqttUser :: mqtt_user(), Topic :: binary()) -> ok | refused.
+emqttd_acl:allow(PubSub, From, Topic)
+
+-spec deny(PubSub :: subscribe | publish, MqttUser :: mqtt_user(), Topic :: binary()) -> ok | refused.
+emqttd_acl:deny(PubSub, From, Topic)
+
 ```
