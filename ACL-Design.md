@@ -30,8 +30,8 @@ Topic       :: all | string()
 allow {clientid, {regexp, "^client_*"}} subscribe "anna"
 deny  {clientid, "xxxx"} publish "#"
 allow {clientid, "abcd"} publish "#"
-allow {peername, "127.0.0.1"} subscribe "$SYS/#"
-allow {peername, "127.0.0.1"} subscribe all
+allow {ipaddr, "127.0.0.1"} subscribe "$SYS/#"
+allow {ipaddr, "127.0.0.1"} subscribe all
 allow {clientid, "clientid"} subscribe  "#"
 allow {clientid, {regexp, "abcd"}} publish "anna"
 allow all subscribe all
