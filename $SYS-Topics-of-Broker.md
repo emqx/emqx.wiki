@@ -83,4 +83,4 @@ TODO...
 
 ## Sys Interval
 
-sys_interval: 1 minute defualt
+sys_interval: 1 minute default
