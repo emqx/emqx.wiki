@@ -35,3 +35,7 @@ make: *** [generate] Error 1
           `{rebar,main,1,[{file,"src/rebar.erl"},{line,58}]},`
           `{escript,run,2,[{file,"escript.erl"},{line,752}]}]}}`
 `make: *** [dist] Error 1`
+
+3. cannot compile emqttd under Chinese folder?
+
+It seems that rebar cannot support Chinese folder name.
