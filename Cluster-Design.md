@@ -3,7 +3,7 @@
 
 1. One 'disc_copies' node and many 'ram_copies' nodes.
 
-2. Topic trie tree will be copied to every clusted node.
+2. Topic trie tree will be copied to every clusterd node.
 
 3. Subscribers to topic will be stored in each node and will not be copied.
 
