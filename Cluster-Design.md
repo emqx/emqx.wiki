@@ -13,7 +13,7 @@
 ./bin/emqttd_ctl cluster DiscNode
 ```
 
-## Mnesia 
+## Mnesia Example
 
 ```
 (emqttd3@127.0.0.1)3> mnesia:info().
