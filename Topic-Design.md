@@ -4,6 +4,7 @@ static: created when broker started
 
 dynamic: created when subscribed, destroyed when unsubscribed 
 
+
 ## Direct or Wildchar
 
 Direct:
