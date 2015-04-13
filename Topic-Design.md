@@ -1,6 +1,8 @@
 ## Topic Types
 
-static, dynamic 
+static: created when broker started
+
+dynamic: created when subscribed, destroyed when unsubscribed 
 
 ## Direct or Wildchar
 
