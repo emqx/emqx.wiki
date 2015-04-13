@@ -14,7 +14,7 @@ a/+/b
 a/#
 #
 
-## Sys Topic
+## SYS Topic
 
 $SYS/#
 
