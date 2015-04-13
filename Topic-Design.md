@@ -1,13 +1,24 @@
+## Topic Types
 
-Direct Topic
+static, dynamic 
 
-or
+## Direct or Wildchar
 
-Wildchar Topic?
+Direct:
 
+a/b/c/d
+
+Wildchar:
 
 a/+/b
 a/#
 #
 
-Trie Data Structure
+## Sys Topic
+
+$SYS/#
+
+## Trie Tree
+
+
+
