@@ -6,7 +6,7 @@
 # emqttd       Startup script for emqttd.
 #
 # chkconfig: 2345 90 10
-# description: emqtts is mqtt broker.
+# description: emqttd is mqtt broker.
 
 # source function library
 . /etc/rc.d/init.d/functions
