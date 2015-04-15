@@ -62,3 +62,5 @@ service emqttd start
 ## erlexec: HOME must be set
 
 uncomment '# export HOME=/root' if "HOME must be set" error.
+
+[How to make unix service see environment variables?](http://unix.stackexchange.com/questions/44370/how-to-make-unix-service-see-environment-variables/44378#44378)
