@@ -1,4 +1,3 @@
-emqttd linux boot script.
 
 ## /etc/init.d/emqttd
 
