@@ -42,6 +42,7 @@ case "$1" in
         echo $"Usage: $0 {start|stop}"
         RETVAL=2
 esac
+```
 
 ## chkconfig
 
@@ -51,7 +52,7 @@ chkconfig --add emqttd
 chkconfig --list
 ```
 
-## boot test
+## Boot test
 
 ```
 service emqttd start
