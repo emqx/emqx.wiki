@@ -52,7 +52,7 @@ chkconfig --add emqttd
 chkconfig --list
 ```
 
-## Boot test
+## boot test
 
 ```
 service emqttd start
