@@ -1,11 +1,65 @@
+## Overview
+
+Linux configuration for emqttd to support one million connections.
 
 
-Erlang TCP
-=========
+## /etc/sysctl.conf
 
+```
+# max file descriptor
+fs.file-max = 1000000
 
-One Million TCP Connections
-==========================
+# Increase number of incoming connections
+net.core.somaxconn = 65536
+```
+
+## /etc/security/limits.conf
+
+```
+*		 soft	nofile		1000000
+*		 hard	nofile		1000000
+```
+
+## emqttd/etc/vm.args
+
+```
+## Heartbeat management; auto-restarts VM if it dies or becomes unresponsive
+## (Disabled by default..use with caution!)
+##-heart
+-smp true
+
+## Enable kernel poll and a few async threads
++K true
++A 64
+
+## max process numbers
++P 1000000
+
+## Increase number of concurrent ports/sockets
+-env ERL_MAX_PORTS 1000000
+
+-env ERTS_MAX_PORTS 1000000
+
+#-env ERL_MAX_ETS_TABLES 1024
+
+## Tweak GC to run more often
+-env ERL_FULLSWEEP_AFTER 1000
+#
+```
+
+## emqttd/etc/app.config
+
+```
+    {listen, [
+        {mqtt, 1883, [
+            {backlog, 1024},
+            {acceptors, 64},
+            {max_clients, 1000000},
+            {access, [{allow, all}]}
+        ]},
+```
+
+## reference
 
 http://news.ycombinator.com/item?id=3028547
 
