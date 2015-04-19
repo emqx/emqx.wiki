@@ -19,8 +19,11 @@ A MQTT Client identified by IpAddr, ClientId and Username.
 ### Rule
 
 {allow, all}.
+
 {deny,  all}.
+
 {allow | deny, Who, Access, TopicFilters}.
+
 
 Who         :: all | ClientId | {client, ClientId} | {ipaddr, IpAddr} | {user, Username}
 
