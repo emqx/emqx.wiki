@@ -68,7 +68,7 @@ Means all cannot subscribe "$SYS/#", "#". But:
 ```
 {deny, all, subscribe, ["$SYS/#", "#"]}.
 ```
-Means that cannot subscribe any topics.
+Means that all cannot subscribe any topics.
 
 ## Config File
 
