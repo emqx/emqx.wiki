@@ -70,6 +70,53 @@ Means all cannot subscribe "$SYS/#", "#". But:
 ```
 Means that cannot subscribe any topics.
 
+## Config File
+
+### etc/acl.config
+
+Default config only allow localhost to subscribe '$SYS/#', '#':
+
+```
+%%%-----------------------------------------------------------------------------
+%%
+%% [ACL Design](https://github.com/emqtt/emqttd/wiki/ACL-Design)
+%%
+%% -type who() :: all | binary() |
+%%               {ipaddr, esockd_access:cidr()} |
+%%               {client, binary()} |
+%%               {user, binary()}.
+%%
+%% -type access() :: subscribe | publish | pubsub.
+%%
+%% -type topic() :: binary().
+%%
+%% -type rule() :: {allow, all} |
+%%                {allow, who(), access(), list(topic())} |
+%%                {deny, all} |
+%%                {deny, who(), access(), list(topic())}.
+%%
+%%%-----------------------------------------------------------------------------
+
+{allow, {ipaddr, "127.0.0.1"}, pubsub, ["$SYS/#", "#"]}.
+
+{deny, all, subscribe, [{eq, "$SYS/#"}, {eq, "#"}]}.
+
+{allow, all}.
+```
+
+### etc/app.config
+
+```
+    {access_control, [
+        %% Authetication. , Anonymous Default
+        ......
+        %% ACL config
+        {acl, [
+            %% User internal ACL module
+            {internal,  [{file, "etc/acl.config"}, {nomatch, allow}]}
+        ]}
+```
+
 ## Access API
 
 Defined in emqttd_acess_control.erl:
