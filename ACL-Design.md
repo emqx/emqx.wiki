@@ -2,56 +2,80 @@
 
 An implementation may restrict access to Server resources based on information provided by the Client such as User Name, Client Identifier, the hostname/IP address of the Client, or the outcome of authentication mechanisms.
   
-## MQTT User
+## MQTT Client
 
-A MQTT User identified by Peername, ClientId and Username.
+A MQTT Client identified by IpAddr, ClientId and Username.
+
+```
+-record(mqtt_client, {
+    clientid    :: binary(),
+    username    :: binary() | undefined,
+    ipaddr      :: inet:ip_address()
+}).
+```
 
 ## Access Rule
 
-### Pattern
+### Rule
 
-allow | deny Who subscribe | publish Topic
+{allow, all}.
+{deny,  all}.
+{allow | deny, Who, Access, TopicFilters}.
 
-Who         :: all | ClientId | {client, ClientId} | {peername, IpAddr} | {username, Username}
+Who         :: all | ClientId | {client, ClientId} | {ipaddr, IpAddr} | {user, Username}
 
-ClientId    :: string() | {regexp, RegExp}
+ClientId    :: string() | all
 
-IpAddr      :: string() | inet:ip_address()
+IpAddr      :: string()
 
-Username    :: string() | {regexp, RegExp}
+Username    :: string() | all
 
-RegExp      :: string()
+Access      :: publish | subscribe | pubsub
 
-Topic       :: all | string()
+TopicFilter :: [Topic]
+
+Topic       :: string()
 
 ### Examples
 
 ```
-allow {clientid, {regexp, "^client_*"}} subscribe "anna"
-deny  {clientid, "xxxx"} publish "#"
-allow {clientid, "abcd"} publish "#"
-allow {ipaddr, "127.0.0.1"} subscribe "$SYS/#"
-allow {ipaddr, "127.0.0.1"} subscribe all
-allow {clientid, "clientid"} subscribe  "#"
-allow {clientid, {regexp, "abcd"}} publish "anna"
-allow all subscribe all
-deny  all subscribe all
-allow all
-deny all
+{allow, {ipaddr, "127.0.0.1"}, subscribe, ["$SYS/#", "#"]}.
+
+{allow, {user, "testuser"}, subscribe, ["a/b/c", "d/e/f/#"]}.
+
+{allow, {user, "admin"}, pubsub, ["a/b/c", "d/e/f/#"]}.
+
+{allow, {client, "testClient"}, subscribe, ["testTopics/testClient"]}.
+
+{allow, all, subscribe, ["clients/$c"]}.
+
+{allow, all, pubsub, ["users/$u/#"]}.
+
+{deny, all, subscribe, [{eq, "$SYS/#"}, {eq, "#"}]}.
+
+{deny, all}.
 ```
+
+### 'eq' Tag
+
+```
+{deny, all, subscribe, [{eq, "$SYS/#"}, {eq, "#"}]}.
+```
+Means all cannot subscribe "$SYS/#", "#". But:
+```
+{deny, all, subscribe, ["$SYS/#", "#"]}.
+```
+Means that cannot subscribe any topics.
 
 ## Access API
 
-Defined in emqttd_acl.erl:
+Defined in emqttd_acess_control.erl:
 
 ```
--spec check(PubSub :: publish | subscribe, MqttUser :: mqtt_user(), Topic :: binary()) -> ok | refused.
-emqttd_acl:check(PubSub, MqttUser, Topic).
-
--spec allow(PubSub :: subscribe | publish, MqttUser :: mqtt_user(), Topic :: binary()) -> ok | refused.
-emqttd_acl:allow(PubSub, From, Topic)
-
--spec deny(PubSub :: subscribe | publish, MqttUser :: mqtt_user(), Topic :: binary()) -> ok | refused.
-emqttd_acl:deny(PubSub, From, Topic)
-
+-spec check_acl(Client, PubSub, Topic) -> allow | deny when
+      Client :: mqtt_client(),
+      PubSub :: pubsub(),
+      Topic  :: binary().
+check_acl(Client, PubSub, Topic) when PubSub =:= publish orelse PubSub =:= subscribe ->
+    ......
 ```
