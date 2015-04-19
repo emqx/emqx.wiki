@@ -119,7 +119,7 @@ Default config only allow localhost to subscribe '$SYS/#', '#':
 
 ## Access API
 
-Defined in emqttd_acess_control.erl:
+Defined in emqttd_access_control.erl:
 
 ```
 -spec check_acl(Client, PubSub, Topic) -> allow | deny when
@@ -128,4 +128,19 @@ Defined in emqttd_acess_control.erl:
       Topic  :: binary().
 check_acl(Client, PubSub, Topic) when PubSub =:= publish orelse PubSub =:= subscribe ->
     ......
+```
+
+## emqttd_acl_mod behaviour
+
+```
+-callback init(AclOpts :: list()) -> {ok, State :: any()}.
+
+-callback check_acl({Client, PubSub, Topic}, State :: any()) -> allow | deny | ignore when
+    Client   :: mqtt_client(),
+    PubSub   :: pubsub(),
+    Topic    :: binary().
+
+-callback reload_acl(State :: any()) -> ok | {error, any()}.
+
+-callback description() -> string().
 ```
