@@ -1,4 +1,3 @@
-# Trace
 
 ## Commands
 
