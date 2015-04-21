@@ -1,26 +1,29 @@
 ## Overview
 
-emqttd could trace packets received/sent by specific clientid or topic, and write trace log into file.
+emqttd could trace packets received/sent from/to specific client, or trace publish/subscribe to specific topic.
+
+emqttd use lager:trace_file api and write trace log to file.
+
 
 ## Trace Commands
 
-### Trace clientid
+### Trace client
 
 ```
-./bin/emqttd_ctl trace client "clientid" "trace_clientid.log"
+./bin/emqttd_ctl trace client "ClientId" "trace_clientid.log"
 ```
 
 ### Trace topic
 
 ```
-./bin/emqttd_ctl trace topic "topic" "trace_topic.log"
+./bin/emqttd_ctl trace topic "Topic" "trace_topic.log"
 ```
 
 ### Stop Trace
 
 ```
-./bin/emqttd_ctl trace client "clientid" off
-./bin/emqttd_ctl trace topic "topic" off
+./bin/emqttd_ctl trace client "ClientId" off
+./bin/emqttd_ctl trace topic "Topic" off
 ```
 
 ### Lookup Traces
@@ -31,7 +34,7 @@ emqttd could trace packets received/sent by specific clientid or topic, and writ
 
 ## Trace API
 
-Trace api is defined in emqttd_trace.erl module:
+Trace API defined in emqttd_trace.erl module:
 
 ```
 -type trace_who() :: {client | topic, binary()}.
