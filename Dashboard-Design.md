@@ -11,3 +11,18 @@ A Web-based dashboard to display broker status, statistics and metrics etc.
 ## Dashboard Plugin
 
 plugins/emqttd_dashboard
+
+## Pages
+
+1. Overview
+
+stats, metrics
+
+2. Clients/Sessions
+
+clients, session details information
+
+3. PubSub 
+
+topics, subscribers
+
