@@ -26,3 +26,6 @@ clients, session details information
 
 topics, subscribers
 
+4. VM, ETS, Mnesia
+
+ets, mnesia information
