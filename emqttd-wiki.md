@@ -1,5 +1,3 @@
-# emqttd wiki
-
 ## Guide
 
 * [ACL Design](ACL Design)
