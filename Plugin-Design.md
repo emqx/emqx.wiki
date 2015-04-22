@@ -35,11 +35,12 @@ All loaded plugins configured in this file. For example:
 
 emqttd_plugin_manager.erl
 
+load_all_plugins() after emqttd application started...
 
-## Process
+load_plugin(Name)
 
-emqttd_plugin_manager:load_all_plugins() after emqttd application started...
+unload_all_plugins() before emqttd application stopped?
 
-emqttd_plugin_manager:unload_all_plugins() before emqttd application stopped?
+unload_plugin(Name)
 
 
