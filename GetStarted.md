@@ -389,6 +389,16 @@ Usage: emqttd_ctl
   trace topic <Topic> off             #stop to trace Topic
 ```
 
+### Query Status
+
+'./bin/emqttd_ctl status' to query running status of broker.
+
+```sh
+feng$ ./bin/emqttd_ctl status
+Node 'emqttd@127.0.0.1' is started
+emqttd is running
+```
+
 ### Query Stats
 
 './bin/emqttd_ctl stats' to query clients, sessions, topics and subscribers statistics of broker.
@@ -430,4 +440,113 @@ packets/subscribe: 0
 packets/unsuback: 0
 packets/unsubscribe: 0
 ```
+
+### Cluster nodes
+
+'./bin/emqttd_ctl cluster <Node>' to cluster with a disc_copy node.
+
+## Cluster  
+
+[Cluster Design Wiki](Cluster Design).
+
+Suppose we cluster two nodes on hosts:
+
+Node | Host   | IpAddress  
+-----|--------|-------------
+node1(disc_copy)| host1 | 192.168.0.10
+node2(ram_copy) | host2  | 192.168.0.20
+
+Steps:
+
+### Configure and start 'node1'
+
+configure 'etc/vm.args':
+
+```
+-name emqttd@192.168.0.10
+```
+
+or
+```
+-name emqttd@host1
+```
+
+if host1, host2 added to /etc/hosts of OS.
+
+then start node1:
+
+```sh
+./bin/emqttd start
+```
+
+### Configure and start 'node2'
+
+configure 'etc/vm.args':
+
+```
+-name emqttd@192.168.0.20
+```
+
+or
+```
+-name emqttd@host2
+```
+
+then start node2:
+
+```sh
+./bin/emqttd start
+```
+
+### Cluster two nodes
+
+Run './bin/emqttd_ctl cluster' on host2:
+
+```sh
+./bin/emqttd_ctl cluster emqttd@192.168.0.10
+```
+
+And then check clustered nodes on any host:
+
+```sh
+./bin/emqttd_ctl cluster
+```
+
+## HTTP and WebSocket
+
+### HTTP Publish
+
+emqttd support HTTP API to publish message from your business server to MQTT clients. For example:
+
+```
+curl -v --basic -u user:passwd -d "qos=1&retain=0&topic=/a/b/c&message=hello from http..." -k http://localhost:8083/mqtt/publish
+```
+
+#### HTTP API URL
+
+```
+HTTP POST http://host:8083/mqtt/publish
+```
+
+#### HTTP Parameters
+
+Name    |  Description
+--------|---------------
+qos     |  QoS(0, 1, 2)
+retain  |  Retain(0, 1)
+topic   |  Topic
+message |  Message
+
+### WebSocket(SSL)
+
+emqttd support MQTT Protocol over WebSocket(SSL).
+
+#### WebSocket URI
+
+```
+ws(s)://host:8083/mqtt 
+```
+#### WebSocket 'Sec-WebSocket-Protocol'
+
+'mqttv3.1' or 'mqttv3.1.1' 
 
