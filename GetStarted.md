@@ -41,7 +41,7 @@ Download binary packages from [http://emqtt.io/downloads](http://emqtt.io/downlo
 And then:
 
 ```
-tar xvf emqttd-ubuntu64-0.x.y-beta.tgz && cd emqttd
+tar xvf emqttd-platform-0.x.y-beta.tgz && cd emqttd
 ```
 
 ### Startup
