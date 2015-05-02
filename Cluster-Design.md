@@ -7,6 +7,9 @@
 
 3. Subscribers to topic will be stored in each node and will not be copied.
 
+## Cluster Architecture
+
+![Cluster Design](http://emqtt.io/static/img/Cluster.png)
 ## Cluster Command
 
 ```sh
@@ -52,3 +55,4 @@ mqtt_retained]
 0 held locks, 0 in queue; 0 local transactions, 0 remote
 0 transactions waits for other nodes: []
 ```
+
