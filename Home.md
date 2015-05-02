@@ -2,7 +2,7 @@
 
 * [Get Started](Get Started)
 * [User Guide](User Guide)
-* [DeveloperGuide](Developer Guide)
+* [Developer Guide](Developer Guide)
 
 ## Design
 
