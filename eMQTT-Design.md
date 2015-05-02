@@ -37,3 +37,8 @@ authorization based ClientId, Username, Sub|Pub, Topic
 ## Cluster
 
 ## Bridge
+
+##TODO: Route Chain...
+
+packet, message handler chain???
+
