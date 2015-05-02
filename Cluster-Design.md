@@ -56,3 +56,6 @@ mqtt_retained]
 0 transactions waits for other nodes: []
 ```
 
+## Cluster vs Bridge
+
+Cluster will copy topic trie tree between nodes, Bridge will not.
