@@ -8,7 +8,7 @@
 
 * [ACL Design](ACL Design)
 * [Authentication](Authentication)
-* [$SYS Topics of Broker]($SYS Topics of Broker)
+* [$SYS Topics]($SYS Topics)
 * [Plugin Design](Plugin Design)
 * [Event Design](Event Design)
 * [Bridge Design](Bridge Design)
