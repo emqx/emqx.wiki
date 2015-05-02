@@ -19,6 +19,10 @@
 
 * [/etc/init.d/emqttd](/etc/init.d/emqttd)
 
+## FAQ
+
+* ...
+
 ## Benchmark
 
 * [One Million Connections](One Million Connections)
