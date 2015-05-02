@@ -565,3 +565,7 @@ ws(s)://host:8083/mqtt
 #### WebSocket 'Sec-WebSocket-Protocol'
 
 'mqttv3.1' or 'mqttv3.1.1' 
+
+## Version
+
+0.7(draft)
