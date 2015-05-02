@@ -6,6 +6,8 @@
 * [Plugin Design](Plugin Design)
 * [Event Design](Event Design)
 * [Bridge Design](Bridge Design)
+* [Trace Design](Trace Design)
+* [MQTT Over WebSocket](MQTT Over WebSocket)
  
 ## Benchmark
 
