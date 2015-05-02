@@ -78,6 +78,20 @@ emqttd will occupy 1883 port for MQTT, 8883 port for MQTT(SSL), 8083 for WebSock
 ./bin/emqttd stop
 ```
 
+## Build
+
+emqttd requires Erlang R17+ to build from source. 
+
+Erlang R17+ and git client should be installed before building emqttd.
+
+Then:
+
+```
+git clone https://github.com/emqtt/emqttd.git
+
+cd emqttd && make && make dist
+```
+
 ## Configuration
 
 All configuration files in 'etc/' folder include:
@@ -549,4 +563,3 @@ ws(s)://host:8083/mqtt
 #### WebSocket 'Sec-WebSocket-Protocol'
 
 'mqttv3.1' or 'mqttv3.1.1' 
-
