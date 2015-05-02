@@ -4,6 +4,8 @@ emqttd is a massively scalable and clusterable MQTT V3.1/V3.1.1 broker written i
 
 emqttd aims to provide a solid, enterprise grade, extensible open-source MQTT broker that could support ten millions of concurrent MQTT clients.
 
+TODO: Application Graph...
+
 ## Requires
 
 emqttd is cross-platform, could run on windows, linux, freebsd and mac os x.
