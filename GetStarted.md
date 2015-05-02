@@ -36,7 +36,7 @@ emqttd is very easy to install and takes on about 5 minutes to download and star
 
 ### Download
 
-Download binary packages from [http://emqtt.io/downloads](http://emqtt.io/downloads].
+Download binary packages from [http://emqtt.io/downloads](http://emqtt.io/downloads).
 
 And then:
 
