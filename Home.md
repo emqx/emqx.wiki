@@ -27,8 +27,6 @@ Welcome to emqttd wiki.
 ## Developer Guide
 
 * [PubSub Sequence](PubSub Sequence)
-* [ACL Design](ACL Design)
-* [Authentication](Authentication)
 * [Plugin Design](Plugin Design)
 * [Event Design](Event Design)
 * [Bridge Design](Bridge Design)
