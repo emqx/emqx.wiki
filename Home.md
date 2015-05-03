@@ -23,13 +23,13 @@ Welcome to emqttd wiki.
 * [$SYS Topics]($SYS Topics)
 * [WebSocket](WebSocket)
 * [Trace](Trace)
+* [Bridge](Bridge)
 
 ## Developer Guide
 
 * [PubSub Sequence](PubSub Sequence)
 * [Plugin Design](Plugin Design)
 * [Event Design](Event Design)
-* [Bridge Design](Bridge Design)
 
 ## Admin Guide
 
