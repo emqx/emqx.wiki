@@ -20,9 +20,14 @@
 
 ## User Guide
 
-### [Authentication](Authentication)
-### [ACL](ACL)
+[Authentication](Authentication)
+
+[ACL](ACL)
+
+[$SYS Topics]($SYS Topics)
+
+[WebSocket](WebSocket)
 
 ## Design Guide
 
-### [PubSub Design](PubSub Design)
+[PubSub Design](PubSub Design)
