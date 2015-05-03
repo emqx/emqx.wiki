@@ -41,6 +41,8 @@
 
 [PubSub Sequence](PubSub Sequence)
 
+[Cluster Design](Cluster Design)
+
 [Plugin Design](Plugin Design)
 
 [Event Design](Event Design)
