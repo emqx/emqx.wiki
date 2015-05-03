@@ -13,6 +13,7 @@ Welcome to emqttd wiki.
 * [Configuration](Configuration)
 * [Administration](Administration)
 * [Cluster](Cluster)
+* [HTTP Publish](HTTP Publish)
 
 ## User Guide
 
@@ -23,7 +24,7 @@ Welcome to emqttd wiki.
 
 ## Admin Guide
 
-* [emqttd.init](emqttd.init)
+* [/etc/init.d/emqttd](/etc/init.d/emqttd)
 * [One Million Connections](One Million Connections)
 
 ## Developer Guide
