@@ -22,6 +22,7 @@ Welcome to emqttd wiki.
 * [ACL](ACL)
 * [$SYS Topics]($SYS Topics)
 * [WebSocket](WebSocket)
+* [Trace](Trace)
 
 ## Admin Guide
 
@@ -30,7 +31,7 @@ Welcome to emqttd wiki.
 
 ## Developer Guide
 
-* [PubSub Design](PubSub Design)
+* [PubSub Sequence](PubSub Sequence)
 * [ACL Design](ACL Design)
 * [Authentication](Authentication)
 * [Plugin Design](Plugin Design)
