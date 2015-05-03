@@ -1,8 +1,12 @@
 ### Introduction
 
-[**Feature List**](Feature List)
+[Overview](Overview)
 
-[**Quick Start**](Quick Start)
+[Goals](Goals)
+
+[Feature List](Feature List)
+
+[Quick Start](Quick Start)
 
 ### Get Start
 
