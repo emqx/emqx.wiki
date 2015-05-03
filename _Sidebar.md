@@ -18,6 +18,9 @@
 
 [Cluster](Cluster)
 
+[HTTP Publish](HTTP Publish)
+
+
 ### User Guide
 
 [Authentication](Authentication)
