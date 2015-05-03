@@ -35,6 +35,8 @@
 
 ### Developer Guide
 
-[PubSub Design](PubSub Design)
+[PubSub Sequence](PubSub Sequence)
+
 [Plugin Design](Plugin Design)
+
 [Event Design](Event Design)
