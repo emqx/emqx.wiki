@@ -39,7 +39,7 @@ emqttd provide three authentication methods by defualt:
         ]},
 ```
 
-### load username with './bin/emqttd_ctl' 
+### load user with './bin/emqttd_ctl' 
 
 Load user with './bin/emqttd_ctl useradd' command.
 
