@@ -24,11 +24,6 @@ Welcome to emqttd wiki.
 * [WebSocket](WebSocket)
 * [Trace](Trace)
 
-## Admin Guide
-
-* [emqttd.init](emqttd.init)
-* [One Million Connections](One Million Connections)
-
 ## Developer Guide
 
 * [PubSub Sequence](PubSub Sequence)
@@ -37,6 +32,11 @@ Welcome to emqttd wiki.
 * [Plugin Design](Plugin Design)
 * [Event Design](Event Design)
 * [Bridge Design](Bridge Design)
+
+## Admin Guide
+
+* [emqttd.init](emqttd.init)
+* [One Million Connections](One Million Connections)
 
 ## FAQ
 
