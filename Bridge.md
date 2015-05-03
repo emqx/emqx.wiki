@@ -1,6 +1,6 @@
 ## Overview
 
-One or more eMQTT brokers could be bridged together. Bridge forward PUBLISH message from one broker node to another. 
+One or more emqttd brokers could be bridged together. Bridge forward PUBLISH message from one broker node to another. 
 
 Clustered nodes will share/copy the same topics tree, but bridge nodes will not.
 
