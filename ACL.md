@@ -77,7 +77,7 @@ Default config only allow localhost to subscribe '$SYS/#', '#':
 ```
 %%%-----------------------------------------------------------------------------
 %%
-%% [ACL Design](https://github.com/emqtt/emqttd/wiki/ACL-Design)
+%% [ACL Design](https://github.com/emqtt/emqttd/wiki/ACL)
 %%
 %% -type who() :: all | binary() |
 %%               {ipaddr, esockd_access:cidr()} |
