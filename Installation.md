@@ -1,5 +1,7 @@
 ## Overview
 
+emqttd is cross-platform, could run on windows, linux, freebsd and mac os x.
+
 emqttd is very easy to install and takes on about 5 minutes to download and startup.
 
 ### Download
