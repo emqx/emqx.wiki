@@ -1,1 +1,1 @@
-Powered by [emqtt.io](http://emqtt.io)
+Version: 0.7.0(Draft). Author: Feng Lee<feng@emqtt.io>.
