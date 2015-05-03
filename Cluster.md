@@ -20,9 +20,9 @@ or
 -name emqttd@host1
 ```
 
-if host1, host2 added to /etc/hosts of OS.
+If host1, host2 added to /etc/hosts of OS.
 
-then start node1:
+Then start node1:
 
 ```sh
 ./bin/emqttd start
@@ -30,7 +30,7 @@ then start node1:
 
 ## Configure and start 'node2'
 
-configure 'etc/vm.args':
+Configure 'etc/vm.args':
 
 ```
 -name emqttd@192.168.0.20
@@ -41,7 +41,7 @@ or
 -name emqttd@host2
 ```
 
-then start node2:
+Then start node2:
 
 ```sh
 ./bin/emqttd start
