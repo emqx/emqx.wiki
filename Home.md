@@ -37,7 +37,6 @@ Welcome to emqttd wiki.
 * [Plugin Design](Plugin Design)
 * [Event Design](Event Design)
 * [Bridge Design](Bridge Design)
-* [Trace Design](Trace Design)
 
 ## FAQ
 
