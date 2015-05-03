@@ -40,3 +40,10 @@
 [Plugin Design](Plugin Design)
 
 [Event Design](Event Design)
+
+## Admin Guide
+
+[emqttd.init](emqttd.init)
+
+[One Million Connections](One Million Connections)
+
