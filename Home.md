@@ -38,7 +38,7 @@ Welcome to emqttd wiki.
 
 ## FAQ
 
-* emqttd and rabbitmq
+* [emqttd and rabbitmq](emqttd and rabbitmq)
 
 ## Benchmark
 
