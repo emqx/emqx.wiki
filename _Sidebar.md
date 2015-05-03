@@ -8,7 +8,7 @@
 
 [Quick Start](Quick Start)
 
-### Get Start
+### Get Started
 
 [Installation](Installation)
 
@@ -18,7 +18,7 @@
 
 [Cluster](Cluster)
 
-## User Guide
+### User Guide
 
 [Authentication](Authentication)
 
@@ -28,6 +28,6 @@
 
 [WebSocket](WebSocket)
 
-## Design Guide
+### Design Guide
 
 [PubSub Design](PubSub Design)
