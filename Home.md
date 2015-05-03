@@ -9,18 +9,20 @@ Welcome to emqttd wiki.
 
 ## Get Started
 
+* [Installation](Installation)
+* [Configuration](Configuration)
+* [Administration](Administration)
+* [Cluster](Cluster)
 
 ## User Guide
+
+* [Authentication](Authentication)
+* [ACL](ACL)
+* [$SYS Topics]($SYS Topics)
 
 ## Developer Guide
 
  
-
-## Guide
-
-* [Get Started](Get Started)
-* [User Guide](User Guide)
-* [Developer Guide](Developer Guide)
 
 ## Design
 
