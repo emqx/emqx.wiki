@@ -1,6 +1,6 @@
 ## Overview
 
-Suppose we cluster two nodes on hosts below:
+Suppose we cluster two nodes on hosts:
 
 Node | Host   | IpAddress  
 -----|--------|-------------
