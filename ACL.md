@@ -70,9 +70,7 @@ Means all cannot subscribe "$SYS/#", "#". But:
 ```
 Means that all cannot subscribe any topics.
 
-## Config File
-
-### etc/acl.config
+## etc/acl.config
 
 Default config only allow localhost to subscribe '$SYS/#', '#':
 
@@ -104,7 +102,7 @@ Default config only allow localhost to subscribe '$SYS/#', '#':
 {allow, all}.
 ```
 
-### etc/app.config
+## etc/app.config
 
 ```
     {access, [
