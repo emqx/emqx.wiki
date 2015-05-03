@@ -1,13 +1,14 @@
-## Introduction
+### Introduction
 
-### [Feature List](Feature List)
-### [Quick Start](Quick Start)
+[Feature List](Feature List)
+[Quick Start](Quick Start)
 
-## Get Start
+### Get Start
 
-### [Installation](Installation)
-### [Configuration](Configuration)
-### [Administration](Administration)
+[Installation](Installation)
+[Configuration](Configuration)
+[Administration](Administration)
+[Cluster](Cluster)
 
 ## User Guide
 
