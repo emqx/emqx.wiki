@@ -1,7 +1,8 @@
 ### Introduction
 
-#### [Feature List](Feature List)
-#### [Quick Start](Quick Start)
+[**Feature List**](Feature List)
+
+[**Quick Start**](Quick Start)
 
 ### Get Start
 
