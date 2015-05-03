@@ -33,6 +33,10 @@
 
 [WebSocket](WebSocket)
 
+[Trace](Trace)
+
+[Bridge](Bridge)
+
 ### Developer Guide
 
 [PubSub Sequence](PubSub Sequence)
