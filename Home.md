@@ -30,9 +30,9 @@ Welcome to emqttd wiki.
 
 ## Developer Guide
 
+* [PubSub Design](PubSub Design)
 * [ACL Design](ACL Design)
 * [Authentication](Authentication)
-* [$SYS Topics]($SYS Topics)
 * [Plugin Design](Plugin Design)
 * [Event Design](Event Design)
 * [Bridge Design](Bridge Design)
