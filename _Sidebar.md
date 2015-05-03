@@ -8,6 +8,8 @@
 
 [Quick Start](Quick Start)
 
+[Benchmark](Benchmark)
+
 ### Get Started
 
 [Installation](Installation)
