@@ -25,7 +25,7 @@ Welcome to emqttd wiki.
 
 ## Admin Guide
 
-* [/etc/init.d/emqttd](/etc/init.d/emqttd)
+* [emqttd.init](emqttd.init)
 * [One Million Connections](One Million Connections)
 
 ## Developer Guide
