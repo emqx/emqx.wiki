@@ -1,5 +1,3 @@
-Welcome to emqttd wiki.
-
 ## Introduction
 
 * [Overview](Overview)
