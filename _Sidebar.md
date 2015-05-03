@@ -33,6 +33,8 @@
 
 [WebSocket](WebSocket)
 
-### Design Guide
+### Developer Guide
 
 [PubSub Design](PubSub Design)
+[Plugin Design](Plugin Design)
+[Event Design](Event Design)
