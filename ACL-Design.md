@@ -54,7 +54,7 @@ Topic       :: string()
 
 {allow, all, pubsub, ["users/$u/#"]}.
 
-{deny, all, subscribe, [{eq, "$SYS/#"}, {eq, "#"}]}.
+{deny, all, subscribe, ["$SYS/#", {eq, "#"}]}.
 
 {deny, all}.
 ```
@@ -107,7 +107,7 @@ Default config only allow localhost to subscribe '$SYS/#', '#':
 ### etc/app.config
 
 ```
-    {access_control, [
+    {access, [
         %% Authetication. , Anonymous Default
         ......
         %% ACL config
