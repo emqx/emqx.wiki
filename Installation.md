@@ -78,7 +78,7 @@ Start console to check if emqttd works.
 
 Notice: execute '.\bin\emqttd', should not cd to 'bin' folder.
 
-If success, a window console will show.
+A window console will show if success. 
 
 ### Install
 
