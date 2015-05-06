@@ -73,7 +73,7 @@ Download windows package from [http://emqtt.io/downloads](http://emqtt.io/downlo
 Start console to check if emqttd works. 
 
 ```
-.\bin\emqttd.cmd console
+.\bin\emqttd console
 ```
 
 Notice: execute '.\bin\emqttd', should not cd to 'bin' folder.
@@ -85,7 +85,7 @@ A window console will show if success.
 Register emqttd service:
 
 ```
-.\bin\emqttd.cmd install
+.\bin\emqttd install
 ```
 
 ### Start
@@ -95,7 +95,7 @@ Notice: should close the console window if opened.
 Start emqttd service:
 
 ```
-.\bin\emqttd.cmd start
+.\bin\emqttd start
 ```
 
 ### Stop
@@ -103,7 +103,7 @@ Start emqttd service:
 Stop emqttd service
 
 ```
-.\bin\emqttd.cmd stop
+.\bin\emqttd stop
 ```
 
 ### Uninstall
@@ -111,8 +111,6 @@ Stop emqttd service
 Uninstall emqttd service
 
 ```
-.\bin\emqttd.cmd uninstall
+.\bin\emqttd uninstall
 ```
 
-
- 
