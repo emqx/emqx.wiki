@@ -68,7 +68,7 @@ cd emqttd && make && make dist
 
 Download windows package from [http://emqtt.io/downloads](http://emqtt.io/downloads). And then unzip to install folder.
 
-### Debug Console
+### Console
 
 Start console to check if emqttd works. 
 
