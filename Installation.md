@@ -61,3 +61,58 @@ git clone https://github.com/emqtt/emqttd.git
 
 cd emqttd && make && make dist
 ```
+
+## Windows 
+
+### Install
+
+Download windows package from [http://emqtt.io/downloads](http://emqtt.io/downloads). And then unzip to install folder.
+
+### Debug Console
+
+Start console to check if emqttd works. 
+
+```
+.\bin\emqttd console
+```
+
+Notice: execute '.\bin\emqttd', should not cd to 'bin' folder.
+
+If success, a window console will show.
+
+### Install
+
+Register emqttd service:
+
+```
+.\bin\emqttd install
+```
+
+### Start
+
+Notice: should close the console window if opened.
+
+Start emqttd service:
+
+```
+.\bin\emqttd start
+```
+
+### Stop
+
+Stop emqttd service
+
+```
+.\bin\emqttd stop
+```
+
+### Uninstall
+
+Uninstall emqttd service
+
+```
+.\bin\emqttd uninstall
+```
+
+
+ 
