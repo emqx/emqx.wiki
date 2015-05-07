@@ -2,7 +2,7 @@
 
 * [Overview](Overview)
 * [Goals](Goals)
-* [Feature List](Feature List)
+* [Features](Features)
 * [Quick Start](Quick Start)
 * [Benchmark](Benchmark)
 
