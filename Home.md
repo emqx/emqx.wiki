@@ -22,6 +22,7 @@
 * [WebSocket](WebSocket)
 * [Trace](Trace)
 * [Bridge](Bridge)
+* [Rewrite](Rewrite)
 
 ## Developer Guide
 
