@@ -30,6 +30,7 @@
 * [Cluster Design](Cluster Design)
 * [Plugin Design](Plugin Design)
 * [Event Design](Event Design)
+* [Hooks Design](Hooks Design)
 
 ## Admin Guide
 
