@@ -1,6 +1,6 @@
 ## Overview 
 
-emqttd support a simple hooks mechanism in 0.8.0 release to extend the broker.
+emqttd supported a simple hooks mechanism in 0.8.0 release to extend the broker.
 
 ## API
 
