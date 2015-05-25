@@ -14,28 +14,32 @@ emqttd_broker Hook API:
 
 ``` 
 -spec hook(Hook :: atom(), Name :: any(), MFA :: mfa()) -> ok | {error, any()}.
-hook(Hook, Name, MFA) 
+hook(Hook, Name, MFA) ->
+    ...
 ```
 
 ### Unhook
 
 ```
 -spec unhook(Hook :: atom(), Name :: any()) -> ok | {error, any()}.
-unhook(Hook, Name) 
+unhook(Hook, Name) ->
+    ...
 ```
 
 ### Foreach Hooks
 
 ```
 -spec foreach_hooks(Hook :: atom(), Args :: list()) -> any().
-foreach_hooks(Hook, Args)
+foreach_hooks(Hook, Args) ->
+    ...
 ```
 
 ### Foldl Hooks
 
 ```
 -spec foldl_hooks(Hook :: atom(), Args :: list(), Acc0 :: any()) -> any().
-foldl_hooks(Hook, Args, Acc0)
+foldl_hooks(Hook, Args, Acc0) ->
+    ...
 ```
 
 ## Hooks 
