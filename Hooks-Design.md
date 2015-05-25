@@ -54,5 +54,5 @@ client_disconnected | foreach | Run when client disconnnected
 
 ## Limit
 
-This design is experimental.
+The design is experimental.
 
