@@ -27,3 +27,17 @@ A 'rewrite' configuration file: etc/rewrite.config, syntax like nginx rewrite ru
     {rewrite, "^y/(.+)/z/(.+)$", "y/z/$2"}
 ]}.
 ```
+
+Then enable 'rewrite' module in etc/emqttd.config:
+
+```
+    %% Modules
+    {modules, [
+        %% Rewrite rules
+        {rewrite, [{file, "etc/rewrite.config"}]}
+    ]},
+```
+
+## Limit
+
+Rewrite is an experimental feature now.
