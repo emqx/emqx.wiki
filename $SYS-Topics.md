@@ -14,7 +14,7 @@ $SYS/brokers/emqttd@host1/version
 $SYS/brokers/emqttd@host2/version
 ```
 
-## Broker Topics
+## Broker $SYS Topics
 
 Topic                          | Description
 -------------------------------|------------
@@ -23,61 +23,123 @@ $SYS/brokers/${node}/version   | Broker Version
 $SYS/brokers/${node}/uptime    | Broker Uptime
 $SYS/brokers/${node}/datetime  | Broker DateTime
 $SYS/brokers/${node}/sysdescr  | Broker Description
+ 
+## Client $SYS Topics
 
+Start with: $SYS/brokers/${node}/clients/
 
-## Client Topics
+Topic                 |   Payload(json)     | Description
+----------------------|---------------------|--------------- 
+${clientid}/connected | {ipaddr: "127.0.0.1", username: "test", session: false, version: 3, connack: 0, ts: 1432648482} | Publish when client connected 
+${clientid}/disconnected | {reason: "normal" | "keepalive_timeout" | "conn_closed"}
+
+Parameters of 'connected' Payload:
+
+```
+ipaddr: "127.0.0.1", 
+username: "test", 
+session: false, 
+version: 3, 
+connack: 0, 
+ts: 1432648482
+```
+
+Parameters of 'disconnected' Payload:
+
+```
+reason: normal,
+ts: 1432648486
+```
+
+## Statistics $SYS Topics
+
+Start with '$SYS/brokers/${node}/stats/'
+
+### Client Stats
 
 Topic                                | Description
 -------------------------------------|------------
-$SYS/brokers/${node}/clients/count   | count of current connected clients
-$SYS/brokers/${node}/clients/max     | max connected clients in the same time
+clients/count   | count of current connected clients
+clients/max     | max connected clients in the same time
 
-## Subscriber Topics
+### Session Stats
 
-Topic                                  | Description
----------------------------------------|------------
-$SYS/brokers/${node}/subscribers/count | count of current subscribers
-$SYS/brokers/${node}/subscribers/max   | max number of subscribers
-$SYS/brokers/${node}/topics/count      | count of current topics
+Topic            | Description
+-----------------|------------
+sessions/count   | count of current sessions
+sessions/max     | max number of sessions
 
-## Bytes sent and received
+### Subscriber Stats
+
+Topic             | Description
+------------------|------------
+subscribers/count | count of current subscribers
+subscribers/max   | max number of subscribers
+
+### Topic Stats
+
+Topic             | Description
+------------------|------------
+topics/count      | count of current topics
+topics/max        | max number of topics
+
+### Queue Stats
+
+Topic             | Description
+------------------|------------
+queues/count      | count of current queues
+queues/max        | max number of queues
+
+
+## Metrics $SYS Topics
+
+Start with '$SYS/brokers/${node}/metrics/'
+
+### Bytes sent and received
 
 Topic                               | Description
 ------------------------------------|------------
-$SYS/brokers/${node}/bytes/received | MQTT Bytes Received since broker started
-$SYS/brokers/${node}/bytes/sent     | MQTT Bytes Sent since the broker started
+bytes/received | MQTT Bytes Received since broker started
+bytes/sent     | MQTT Bytes Sent since the broker started
 
-## Packets sent and received
+### Packets sent and received
  
-Topic                                         | Description
-----------------------------------------------|------------
-$SYS/brokers/${node}/packets/received         | MQTT Packets received
-$SYS/brokers/${node}/packets/sent             | MQTT Packets sent
-$SYS/brokers/${node}/packets/connect          | MQTT CONNECT Packet received
-$SYS/brokers/${node}/packets/connack          | MQTT CONNACK Packet sent
-$SYS/brokers/${node}/packets/publish/received | MQTT PUBLISH packets received
-$SYS/brokers/${node}/packets/publish/sent     | MQTT PUBLISH packets sent
-$SYS/brokers/${node}/packets/subscribe        | MQTT SUBSCRIBE Packets received
-$SYS/brokers/${node}/packets/suback           | MQTT SUBACK packets sent
-$SYS/brokers/${node}/packets/unsubscribe      | MQTT UNSUBSCRIBE Packets received
-$SYS/brokers/${node}/packets/unsuback         | MQTT UNSUBACK Packets sent
-$SYS/brokers/${node}/packets/pingreq          | MQTT PINGREQ packets received
-$SYS/brokers/${node}/packets/pingresp         | MQTT PINGRESP Packets sent
-$SYS/brokers/${node}/packets/disconnect       | MQTT DISCONNECT Packets received
+Topic                    | Description
+-------------------------|------------
+packets/received         | MQTT Packets received
+packets/sent             | MQTT Packets sent
+packets/connect          | MQTT CONNECT Packet received
+packets/connack          | MQTT CONNACK Packet sent
+packets/publish/received | MQTT PUBLISH packets received
+packets/publish/sent     | MQTT PUBLISH packets sent
+packets/subscribe        | MQTT SUBSCRIBE Packets received
+packets/suback           | MQTT SUBACK packets sent
+packets/unsubscribe      | MQTT UNSUBSCRIBE Packets received
+packets/unsuback         | MQTT UNSUBACK Packets sent
+packets/pingreq          | MQTT PINGREQ packets received
+packets/pingresp         | MQTT PINGRESP Packets sent
+packets/disconnect       | MQTT DISCONNECT Packets received
 
-## Messages sent and received
+### Messages sent and received
 
 Topic                                  | Description
 ---------------------------------------|-------------------
-$SYS/brokers/${node}/messages/received | Messages Received
-$SYS/brokers/${node}/messages/sent     | Messages Sent
-$SYS/brokers/${node}/messages/retained | Messages Retained
-$SYS/brokers/${node}/messages/stored   | TODO: Messages Stored
-$SYS/brokers/${node}/messages/dropped  | Messages Dropped
+messages/received | Messages Received
+messages/sent     | Messages Sent
+messages/retained | Messages Retained
+messages/stored   | TODO: Messages Stored
+messages/dropped  | Messages Dropped
 
 ## VM Load Topics
 
-TODO...
+Start with '$SYS/brokers/${node}/vm/'
+
+Topic            | Description
+-----------------|-------------------
+memory/*         | TODO
+cpu/*            | TODO
+processes/*      | TODO
+
 
 ## Sys Interval
 
