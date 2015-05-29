@@ -31,16 +31,16 @@ Start with: $SYS/brokers/${node}/clients/
 
 Topic                 |   Payload(json)     | Description
 ----------------------|---------------------|--------------- 
-${clientid}/connected | {ipaddr: "127.0.0.1", username: "test", session: false, version: 3, connack: 0, ts: 1432648482} | Publish when client connected 
+${clientid}/connected | {ipaddress: "127.0.0.1", username: "test", session: false, version: 3, connack: 0, ts: 1432648482} | Publish when client connected 
 ${clientid}/disconnected | {reason: "normal" | "keepalive_timeout" | "conn_closed"}
 
 Parameters of 'connected' Payload:
 
 ```
-ipaddr: "127.0.0.1", 
+ipaddress: "127.0.0.1", 
 username: "test", 
 session: false, 
-version: 3, 
+protocol: 3, 
 connack: 0, 
 ts: 1432648482
 ```
