@@ -3,9 +3,9 @@
 When client connected or disconnected, broker could publish presence messages to:
 
 ```
-$SYS/borkers/${broker}/clients/${clientId}/connected
+$SYS/brokers/${broker}/clients/${clientId}/connected
 
-$SYS/borkers/${broker}/clients/${clientId}/disconnected
+$SYS/brokers/${broker}/clients/${clientId}/disconnected
 ```
 
 Payload examples:
