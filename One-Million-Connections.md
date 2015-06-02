@@ -1,3 +1,4 @@
+
 ## Overview
 
 Linux configuration for emqttd to support one million connections.
@@ -19,6 +20,8 @@ net.core.somaxconn = 65536
 *		 soft	nofile		1000000
 *		 hard	nofile		1000000
 ```
+
+Notice: restart server after tune the kernel parameters.
 
 ## emqttd/etc/vm.args
 
