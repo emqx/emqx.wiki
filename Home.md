@@ -39,5 +39,6 @@
 
 ## FAQ
 
+* [FAQ](FAQ)
 * [emqttd and rabbitmq](emqttd and rabbitmq)
 
