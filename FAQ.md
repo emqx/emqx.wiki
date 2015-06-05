@@ -41,3 +41,8 @@ MQTT Subscribe/Publish Access Control by etc/acl.config, Example:
 Q2. cannot compile emqttd under Chinese folder?
 
 It seems that rebar cannot support Chinese folder name.
+
+Q3. emqttd is ready for production ? 
+
+The core functions are solid and scalable. A small full-time team with many contributors are developing this project. You could submit issues if any feature requests or bug reports.
+
