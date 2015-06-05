@@ -20,14 +20,15 @@ tcp 0 0 0.0.0.0:1883 0.0.0.0:* LISTEN 16745/beam.smp
 
 Access control of emqttd broker has two layers:
 
-1. eSockd TCP Acceptor, Ipaddress based Access Control, Example:
+eSockd TCP Acceptor, Ipaddress based Access Control, Example:
 
 ```
   {access, [{deny, "192.168.1.1"},
             {allow, "192.168.1.0/24"},
             {deny, all}]}
 ```
-2. MQTT Subscribe/Publish Access Control by etc/acl.config, Example:
+
+MQTT Subscribe/Publish Access Control by etc/acl.config, Example:
 
 ```
 {allow, {ipaddr, "127.0.0.1"}, pubsub, ["$SYS/#", "#"]}.
@@ -36,7 +37,6 @@ Access control of emqttd broker has two layers:
 
 {allow, all}.
 ```
-
 
 Q2. cannot compile emqttd under Chinese folder?
 
