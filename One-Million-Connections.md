@@ -52,17 +52,28 @@ Notice: restart server after tune the kernel parameters.
 
 ## emqttd/etc/app.config
 
-```
-    {listen, [
-        {mqtt, 1883, [
-            {backlog, 1024},
-            {acceptors, 64},
-            {max_clients, 1000000},
-            {access, [{allow, all}]}
-        ]},
-```
+Tune the TCP acceptor pool and number of max allowed clients:
 
-**Notice: Should tune log level of lager, otherwise log message flood will crash the broker. **
+```
+    {listeners, [
+        {mqtt, 1883, [
+            %% Size of acceptor pool
+            {acceptors, 64},
+            %% Maximum number of concurrent clients
+            {max_clients, 1000000},
+            %% Socket Access Control
+            {access, [{allow, all}]},
+            %% Socket Options
+            {sockopts, [
+                {backlog, 1024}
+                %Set buffer if hight thoughtput
+                %{recbuf, 4096},
+                %{sndbuf, 4096}
+                %{buffer, 4096},
+            ]}
+        ]},```
+
+**Notice: Tune log level of lager, otherwise log message flood will crash the broker. **
 
 ```
  {lager, [
