@@ -46,3 +46,6 @@ Q3. emqttd is ready for production ?
 
 The core functions are solid and scalable. A small full-time team with many contributors are developing this project. You could submit issues if any feature requests or bug reports.
 
+Q4. Benchmark and performance issue
+
+Wiki: https://github.com/emqtt/emqttd/wiki/One-Million-Connections
