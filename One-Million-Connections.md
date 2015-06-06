@@ -62,6 +62,28 @@ Notice: restart server after tune the kernel parameters.
         ]},
 ```
 
+**Notice: Should tune log level of lager, otherwise log message flood will crash the broker. **
+
+```
+ {lager, [
+    {colored, true},
+    {async_threshold, 1000},
+    {error_logger_redirect, false},
+    {crash_log, "log/emqttd_crash.log"},
+    {handlers, [
+        {lager_file_backend, [
+            {formatter_config, [time, " ", pid, " [",severity,"] ", message, "\n"]},
+            {file, "log/emqttd_error.log"},
+            {level, error},
+            {size, 104857600},
+            {date, "$D0"},
+            {count, 30}
+        ]}
+    ]}
+ ]},
+
+```
+
 ## reference
 
 http://news.ycombinator.com/item?id=3028547
