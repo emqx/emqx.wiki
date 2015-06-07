@@ -1,3 +1,14 @@
+## overview
+
+stored in session:
+
+1. all subscriptions
+2. inflight qos1, qos2 messages sent to the client but unacked
+3. inflight qos2 messages received from client and waiting for pubrel
+3. all qos1, qos2 messages published to when client is disconnected
+
+
+
 ## session manager
 
 ```erlang
