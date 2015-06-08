@@ -4,8 +4,10 @@ If CleanSession is set to 0, the Server MUST resume communications with the Clie
 the current Session (as identified by the Client identifier). If there is no Session associated with the Client identifier the Server MUST create a new Session. The Client and Server MUST store the Session after
 the Client and Server are disconnected[MQTT-3.1.2-4].
 
+
 CleanSession set to 0, the Server MUST store further QoS 1 and QoS 2 messages that match any
 After the disconnection of a Session that had subscriptions that the client had at the time of disconnection as part of the Session state
+
 
 It MAY also store QoS 0 messages that meet the same criteria.
 
