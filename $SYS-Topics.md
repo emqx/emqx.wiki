@@ -131,6 +131,16 @@ messages/retained | Messages Retained
 messages/stored   | TODO: Messages Stored
 messages/dropped  | Messages Dropped
 
+## Alarm Topics
+
+Start with '$SYS/brokers/${node}/alarms/'
+
+Topic            | Description
+-----------------|-------------------
+alert            | New Alarm
+clear            | Clear Alarm
+
+
 ## VM Load Topics
 
 Start with '$SYS/brokers/${node}/vm/'
