@@ -1,6 +1,6 @@
 ## Overview
 
-The broker redesigned a simple in-memory message queue mechanism in 0.9.0, to support offline queue and inflight window.
+The broker redesigned a simple in-memory message queue/session mechanism in 0.9.0, to support offline queue and inflight window.
 
 Notice that MQTT is not an enterprise messaging queue. MQTT assume that client
 should be online in most of the time.
