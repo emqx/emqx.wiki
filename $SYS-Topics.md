@@ -137,8 +137,8 @@ Start with '$SYS/brokers/${node}/alarms/'
 
 Topic            | Description
 -----------------|-------------------
-alert            | New Alarm
-clear            | Clear Alarm
+${alarmId}/alert | New Alarm
+${alarmId}/clear | Clear Alarm
 
 
 ## VM Load Topics
