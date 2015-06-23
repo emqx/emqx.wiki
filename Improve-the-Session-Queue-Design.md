@@ -9,13 +9,14 @@ If the broker restarted or crashed, all the messages queued will be gone.
 
 ## Design
 
+```
 
        |<------------ Max Length of Queue ---------->|
        -----------------------------------------------
  IN -> |       Pending Messages   | Inflight Window  | -> Out
        -----------------------------------------------
                                   |<--Max Inflight-->|
-
+```
 
 1. Inflight Window to store the messages awaiting for ack.
 
