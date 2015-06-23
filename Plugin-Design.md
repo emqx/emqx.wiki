@@ -10,16 +10,13 @@ git submodule add https://github.com/emqtt/emqttd_dashboard.git plugins/emqttd_d
 make
 ```
 
-## Usage
-
-## Commands
+## Admin
 
 ./bin/emqttd_ctl plugins list
 
 ./bin/emqttd_ctl plugin load emqttd_plugin_demo
 
 ./bin/emqttd_ctl plugin unload emqttd_plugin_demo
-
 
 ## etc/plugins.config
 
