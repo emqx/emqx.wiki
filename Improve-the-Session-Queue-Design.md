@@ -20,9 +20,11 @@ If the broker restarted or crashed, all the messages queued will be gone.
 
 1. Inflight Window to store the messages awaiting for ack.
 
-2. Suspend IN messages when the queue is deactive, or inflight windows is full.
+2. Suspend IN messages when the persistent client disconnected, or inflight windows is full.
 
 3. If the queue is full, dropped qos0 messages if store_qos0 is true, otherwise dropped the oldest pending one.
+
+4. Tune the inflight window to balance message order and throughput. Large value for high throughput, and smaller for message order assurance.
 
 
 ## etc/emqttd.config
