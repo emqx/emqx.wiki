@@ -1,3 +1,29 @@
+## Overview
+
+The broker redesigned a simple in-memory message queue mechanism in 0.9.0, to support offline queue and inflight window.
+
+Notice that MQTT is not an enterprise messaging queue. MQTT assume that client
+should be online in most of the time.
+
+If the broker restarted or crashed, all the messages queued will be gone.
+
+## Design
+
+
+       |<------------ Max Length of Queue ---------->|
+       -----------------------------------------------
+ IN -> |       Pending Messages   | Inflight Window  | -> Out
+       -----------------------------------------------
+                                  |<--Max Inflight-->|
+
+
+1. Inflight Window to store the messages awaiting for ack.
+
+2. Suspend IN messages when the queue is deactive, or inflight windows is full.
+
+3. If the queue is full, dropped qos0 messages if store_qos0 is true, otherwise dropped the oldest pending one.
+
+
 ## etc/emqttd.config
 
 ```
