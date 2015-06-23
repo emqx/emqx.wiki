@@ -50,7 +50,7 @@ The core features are solid and scalable. A small full-time team with many contr
 
 Wiki: https://github.com/emqtt/emqttd/wiki/One-Million-Connections
 
-## Q5. Does ‘session’stand for clientID？when session expired what will happen？All queued messages will be deleted and subscribed topics will be deleted too？when reconnected， need redo subscription？(#150)
+## Q5. 'session' identified by clientID？when session expired what will happen？All queued messages will be deleted and subscribed topics will be deleted too？when reconnected， need redo subscription？(#150)
 
 When a client connected to broker with 'clean session' flag 0, a session identified by clientId will be created. The session will expire after 48 hours if no client connections bind with it, and all queued messages and subscriptions will be dropped.
 
