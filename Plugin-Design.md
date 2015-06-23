@@ -1,6 +1,14 @@
 ## Overview
 
-A plugin is just an erlang application that extends emqttd broker functions.
+A plugin is just an erlang application that extends emqttd broker features.
+
+## Submodule
+
+Git submodule to compile a plugin with the broker, For example:
+```
+git submodule add https://github.com/emqtt/emqttd_dashboard.git plugins/emqttd_dashboard
+make
+```
 
 ## Usage
 
