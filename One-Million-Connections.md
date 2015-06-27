@@ -50,7 +50,7 @@ Notice: restart server after tune the kernel parameters.
 #
 ```
 
-## emqttd/etc/app.config
+## emqttd/etc/emqttd.config
 
 Tune TCP acceptor pool and number of max allowed clients:
 
