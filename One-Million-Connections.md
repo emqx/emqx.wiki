@@ -71,7 +71,8 @@ Tune TCP acceptor pool and number of max allowed clients:
                 %{sndbuf, 4096}
                 %{buffer, 4096},
             ]}
-        ]},```
+        ]},
+```
 
 **Notice: Tune log level of lager, otherwise log message flood will crash the broker. **
 
