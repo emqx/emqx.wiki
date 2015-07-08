@@ -56,3 +56,16 @@ client_disconnected | foreach | Run when client disconnnected
 
 The design is experimental.
 
+TODO: 0.9.0 Hooks
+
+Hooks in 0.9.0:
+
+1. client.connected
+2. client.disconnected
+3. client.subscribe
+4. client.unsubscribe
+5. message.publish
+6. message.acked
+
+.....
+
