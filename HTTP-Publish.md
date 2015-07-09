@@ -16,6 +16,7 @@ HTTP POST http://host:8083/mqtt/publish
 
 Name    |  Description
 --------|---------------
+client  |  ClientId
 qos     |  QoS(0, 1, 2)
 retain  |  Retain(0, 1)
 topic   |  Topic
