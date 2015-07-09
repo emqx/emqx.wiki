@@ -1,6 +1,6 @@
 ## Overview 
 
-emqttd supported a simple hooks mechanism in 0.8.0 release to extend the broker.
+emqttd supported a simple hooks mechanism in 0.8.0 release to extend the broker. The designed is improved in 0.9.0 release.
 
 ## API
 
@@ -46,26 +46,23 @@ foldl_hooks(Hook, Args, Acc0) ->
 
 Name             | Type      | Description
 ---------------  | ----------| --------------
-client_connected | foreach   | Run when client connected successfully
-client_subscribe | foldl     | Run when client subscribe topics
-client_unsubscribe | foldl   | Run when client unsubscribe topics
-client_publish   | foldl     | Run when client publish message
-client_disconnected | foreach | Run when client disconnnected
+client.connected | foreach   | Run when client connected successfully
+client.subscribe | foldl     | Run when client subscribe topics
+client.unsubscribe | foldl   | Run when client unsubscribe topics
+message.publish   | foldl     | Run when message is published
+message.acked   | foldl     | Run when message is acked
+client.disconnected | foreach | Run when client is disconnnected
 
+## End-to-End Message Pub/Ack
+
+Could use 'message.publish', 'message.acked' hooks to implement end-to-end message pub/ack:
+
+```
+ PktId <-- --> MsgId <-- --> MsgId <-- --> PktId
+     |<--- Qos --->|<---PubSub--->|<-- Qos -->|
+```
 ## Limit
 
 The design is experimental.
 
-TODO: 0.9.0 Hooks
-
-Hooks in 0.9.0:
-
-1. client.connected
-2. client.disconnected
-3. client.subscribe
-4. client.unsubscribe
-5. message.publish
-6. message.acked
-
-.....
 
