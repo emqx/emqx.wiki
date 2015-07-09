@@ -63,7 +63,7 @@ etc/ssl/*          | SSL certificate and key files
 
 This is the main erlang application file for emqttd broker. You could configure authentication, ACL, mqtt protocol parameters and listeners of the broker.
 
-### configure authentication and ACL
+### Configure authentication and ACL
 
 ```erlang
     %% Authentication and Authorization
@@ -85,7 +85,7 @@ This is the main erlang application file for emqttd broker. You could configure 
     ]},
 ```
 
-### configure MQTT protocol
+### Configure MQTT Session/Queue
 
 ```erlang
     %% MQTT Protocol Options
@@ -94,8 +94,8 @@ This is the main erlang application file for emqttd broker. You could configure 
         {packet, [
             %% Max ClientId Length Allowed
             {max_clientid_len, 1024},
-            %% Max Packet Size Allowed, 4K default
-            {max_packet_size,  4096}
+            %% Max Packet Size Allowed, 64K default
+            {max_packet_size,  65536}
         ]},
         %% Client
         {client, [
@@ -105,17 +105,45 @@ This is the main erlang application file for emqttd broker. You could configure 
         ]},
         %% Session
         {session, [
-            %% Expired after 24 hours
-            {expires, 24},
-            %% Max offline message queue
-            {max_queue, 100},
-            %% Store Qos0?
-            {store_qos0, false}
+            %% Expired after 2 days
+            {expired_after, 48},
+
+            %% Max number of QoS 1 and 2 messages that can be “in flight” at one time.
+            %% 0 means no limit
+            {max_inflight, 100},
+
+            %% Max retries for unack Qos1/2 messages
+            {unack_retries, 3},
+
+            %% Retry after 4, 8, 16 seconds
+            {unack_timeout, 4},
+
+            %% Awaiting PUBREL Timeout
+            {await_rel_timeout, 8},
+
+            %% Max Packets that Awaiting PUBREL, 0 means no limit
+            {max_awaiting_rel, 0}
+
+        ]},
+        %% Session
+        {queue, [
+            %% Max queue length. enqueued messages when persistent client disconnected,
+            %% or inflight window is full.
+            {max_length, 1000},
+
+            %% Low-water mark of queued messsages
+            {low_watermark, 0.2},
+
+            %% High-water mark of queued messsages
+            {high_watermark, 0.6},
+
+            %% Queue Qos0 messages?
+            {queue_qos0, true}
         ]}
     ]},
 ```
 
-### configure broker paramters
+### Configure broker parameters
 
 ```erlang
     %% Broker Options
@@ -143,9 +171,27 @@ This is the main erlang application file for emqttd broker. You could configure 
             {ping_down_interval, 1} %seconds
         ]}
     ]},
+
+```
+### Configure extended modules
+
+```
+    %% Modules
+    {modules, [
+        %% Client presence management module.
+        %% Publish messages when client connected or disconnected
+        {presence, [{qos, 0}]},
+
+        %% Subscribe topics automatically when client connected
+        {autosub, [{"$Q/client/$c", 0}]}
+
+        %% Rewrite rules
+        %% {rewrite, [{file, "etc/rewrite.config"}]}
+
+    ]},
 ```
 
-### configure listeners
+### Configure Listeners
 
 ```erlang
     %% Listeners
