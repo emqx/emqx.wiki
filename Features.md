@@ -7,12 +7,12 @@
 * TCP/SSL Connection Support
 * MQTT Over Websocket(SSL) Support
 * HTTP Publish API Support
-* [$SYS/borkers/#](https://github.com/emqtt/emqtt/wiki/$SYS-Topics-of-Broker) Support
+* [$SYS/brokers/#](https://github.com/emqtt/emqtt/wiki/$SYS-Topics-of-Broker) Support
 * Client Authentication with clientId, ipaddress
 * Client Authentication with username, password.
 * Client ACL control with ipaddress, clientid, username.
 * Cluster brokers on several servers.
-* Bridge brokers locally or remotelly
+* Bridge brokers locally or remotely
 * 500K+ concurrent clients connections per server
 * Extensible architecture with plugin support
 * Passed eclipse paho interoperability tests
