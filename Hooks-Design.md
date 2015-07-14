@@ -50,7 +50,7 @@ client.connected | foreach   | Run when client connected successfully
 client.subscribe | foldl     | Run when client subscribe topics
 client.unsubscribe | foldl   | Run when client unsubscribe topics
 message.publish   | foldl     | Run when message is published
-message.acked   | foldl     | Run when message is acked
+message.acked   | foreach     | Run when message is acked
 client.disconnected | foreach | Run when client is disconnnected
 
 ## End-to-End Message Pub/Ack
