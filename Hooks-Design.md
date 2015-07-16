@@ -47,7 +47,8 @@ foldl_hooks(Hook, Args, Acc0) ->
 Name             | Type      | Description
 ---------------  | ----------| --------------
 client.connected | foreach   | Run when client connected successfully
-client.subscribe | foldl     | Run when client subscribe topics
+client.subscribe | foldl     | Run before client subscribe topics
+client.subscribe.after | foreach | Run After client subscribe topics
 client.unsubscribe | foldl   | Run when client unsubscribe topics
 message.publish   | foldl     | Run when message is published
 message.acked   | foreach     | Run when message is acked
