@@ -7,6 +7,16 @@
 
 3. Subscribers to topic will be stored in each node and will not be copied.
 
+## Cluster Strategy
+
+TODO:...
+
+1. A message only gets forwarded to other cluster nodes if a cluster node is interested in it. this reduces the network traffic tremendously, because it prevents nodes from forwarding unnecessary messages.
+
+2. As soon as a client on a node subscribes to a topic it becomes known within the cluster. If one of the clients somewhere in the cluster is publishing to this topic, the message will be delivered to its subscriber no matter to which cluster node it is connected.
+
+....
+
 ## Cluster Architecture
 
 ![Cluster Design](http://emqtt.io/static/img/Cluster.png)
