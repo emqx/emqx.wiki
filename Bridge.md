@@ -6,7 +6,55 @@ Clustered nodes will share/copy the same topics tree, but bridge nodes will not.
 
 ## Achitecture
 
-Pub -----> Broker1 ---Foward--> Broker2 --Forward-->Broker3 -> Sub
+Pub -----> Broker1 --- Bridge Foward--> Broker2 -- Bridge Forward --> Broker3 -> Sub
+
+## User Guide
+
+For example, two brokers:
+
+Node              | MQTT Port 
+----------------- |-----------
+emqttd1@127.0.0.1 | 1883
+emqttd2@127.0.0.1 | 2883
+
+Create a bridge from emqtt1 to emqttd2, follow steps:
+
+1. Start brokers
+
+```
+cd emqttd1/ && ./bin/emqttd start
+cd emqttd2/ && ./bin/emqttd start
+```
+
+2. Create bridge on emqttd1
+
+```
+cd emqttd1/ && ./bin/emqttd_ctl bridges start emqttd2@127.0.0.1 topic/# qos=2&suffix=/suffix
+```
+
+Print if successfully:
+
+```
+bridge is started."
+```
+
+Show bridges:
+
+```
+./bin/emqttd_ctl bridges list
+```
+
+3. Subscribe on emqttd2
+
+```
+cd emqttd2 && mosquitto_sub -t topic/# -d -p 2883 -q 2
+```
+
+4. Publish on emqttd1
+
+```
+cd emqttd1 && mosquitto_pub -t topic/1 -m hello -q 1
+```
 
 ## API
 
