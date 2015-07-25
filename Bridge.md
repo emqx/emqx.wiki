@@ -48,13 +48,13 @@ Show bridges:
 ### 3. Subscribe on emqttd2
 
 ```
-cd emqttd2 && mosquitto_sub -t topic/# -d -p 2883 -q 2
+mosquitto_sub -t topic/# -d -p 2883 -q 2
 ```
 
 ### 4. Publish on emqttd1
 
 ```
-cd emqttd1 && mosquitto_pub -t topic/1 -m hello -q 1
+mosquitto_pub -t topic/1 -m hello -q 1
 ```
 
 ## API
