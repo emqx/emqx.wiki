@@ -4,9 +4,9 @@ One or more emqttd brokers could be bridged together. Bridge forward PUBLISH mes
 
 Clustered nodes will share/copy the same topics tree, but bridge nodes will not.
 
-## Achitecture
+## Architecture
 
-Pub -----> Broker1 --- Bridge Foward--> Broker2 -- Bridge Forward --> Broker3 -> Sub
+Pub -----> Broker1 --- Bridge Forward--> Broker2 -- Bridge Forward --> Broker3 -> Sub
 
 ## User Guide
 
@@ -48,13 +48,41 @@ Show bridges:
 ### 3. Subscribe on emqttd2
 
 ```
-mosquitto_sub -t topic/# -d -p 2883 -q 2
+mosquitto_sub -p 2883 -t topic/# -q 2 -d
 ```
 
 ### 4. Publish on emqttd1
 
 ```
-mosquitto_pub -t topic/1 -m hello -q 1
+mosquitto_pub -p 1883 -t topic/1 -m hello -q 1
+```
+
+## Admin Commands
+
+```sh
+#query bridges
+./bin/emqttd_ctl bridges list
+
+#start bridge                       
+./bin/emqttd_ctl bridges start <Node> <Topic>
+
+#start bridge with options
+./bin/emqttd_ctl bridges start <Node> <Topic> <Options>
+
+#stop bridge  
+./bin/emqttd_ctl bridges stop <Node> <Topic>
+```
+
+<Options>: 
+
+```
+Options:
+  qos     = 0 | 1 | 2
+  prefix  = string
+  suffix  = string
+  queue   = integer
+Example:
+  qos=2,prefix=abc/,suffix=/yxz,queue=1000
 ```
 
 ## API
@@ -88,18 +116,7 @@ ping_down_interval | pos_integer() | ping interval when bridge node down
 3. auto reconnect with remote node?
 4. RemoteTopicPrefix??? 
 
-## Admin Commands
 
-```sh
-#query bridges
-./bin/emqttd_ctl bridges
-
-#start bridge                       
-./bin/emqttd_ctl start_bridge <Node> <Topic>
-
-#stop bridge    
-./bin/emqttd_ctl stop_bridge <Node> <Topic>
-```
 ## TODO: Round Robbin Bridge??
 
 --->Bridge Group --> Bridge ->
