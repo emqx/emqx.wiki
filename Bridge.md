@@ -12,13 +12,13 @@ Pub -----> Broker1 --- Bridge Foward--> Broker2 -- Bridge Forward --> Broker3 ->
 
 For example, two brokers:
 
-Node              | MQTT Port 
------------------ |-----------
-emqttd1@127.0.0.1 | 1883
-emqttd2@127.0.0.1 | 2883
+Name    | Node              | MQTT Port 
+--------|------------------ |-----------
+emqttd1 | emqttd1@127.0.0.1 | 1883
+emqttd2 | emqttd2@127.0.0.1 | 2883
 
 
-Create a bridge from emqtt1 to emqttd2, follow steps:
+Create a bridge from emqttd1 to emqttd2, follow steps:
 
 ### 1. Start brokers
 
