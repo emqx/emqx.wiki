@@ -28,6 +28,8 @@ Then start node1:
 ./bin/emqttd start
 ```
 
+**Notice that 'data/mnesia/*' should be removed before you start the broker with different node name.**
+
 ## Configure and start 'node2'
 
 Configure 'etc/vm.args':
