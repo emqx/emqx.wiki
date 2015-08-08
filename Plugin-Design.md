@@ -61,6 +61,7 @@ Use './bin/emqttd_ctl' to load/unload plugin, when emqttd broker started.
 
 ```
 ./bin/emqttd_ctl plugins load emqttd_plugin_demo
+
 ./bin/emqttd_ctl plugins unload emqttd_plugin_demo
 ```
 
