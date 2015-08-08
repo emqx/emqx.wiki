@@ -9,9 +9,10 @@ The plugin application should be in "emqttd/plugins/" folder to build.
 
 ## Plugin Project
 
-You could create a standalone plugin project outside emqttd, and then "git submodule" to add it to "emqttd/plugins/" folder. 
+You could create a standalone plugin project outside emqttd, and then add it to "emqttd/plugins/" folder by "git submodule". 
 
-Git submodule to compile a plugin with the broker, For example:
+Git submodule to compile emqttd_dashboard plugin with the broker, For example:
+
 ```
 git submodule add https://github.com/emqtt/emqttd_dashboard.git plugins/emqttd_dashboard
 make
