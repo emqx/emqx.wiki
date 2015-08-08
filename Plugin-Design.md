@@ -1,8 +1,15 @@
 ## Overview
 
-A plugin is just an erlang application that extends emqttd broker features.
+**Notice that 0.10.0 release with a new plugin architecture.**
 
-## Submodule
+A plugin is just an erlang application that extends emqttd broker.
+
+The plugin application should be in "emqttd/plugins/" folder to build. 
+
+
+## Plugin Project
+
+You could create a standalone plugin project outside emqttd, and then "git submodule" to add it to "emqttd/plugins/" folder. 
 
 Git submodule to compile a plugin with the broker, For example:
 ```
@@ -10,40 +17,69 @@ git submodule add https://github.com/emqtt/emqttd_dashboard.git plugins/emqttd_d
 make
 ```
 
-## Admin
+## plugin.config
 
-./bin/emqttd_ctl plugins list
+**Each plugin should have a 'etc/plugin.config' file**
 
-./bin/emqttd_ctl plugin load emqttd_plugin_demo
+For example, project structure of emqttd_dashboard plugin:
 
-./bin/emqttd_ctl plugin unload emqttd_plugin_demo
+```
+ LICENSE
+ README.md
+ ebin
+ etc
+ priv
+ src
+```
 
-## etc/plugins.config
-
-All loaded plugins configured in this file. For example:
+etc/plugin.config for emqttd_dashboard plugin:
 
 ```
 [
- {emqttd_plugin_demo, [
-    {config, value}
- ]},
- {emqttd_dashboard, [
+  {emqttd_dashboard, [
     {listener,
-        {http, 8080, [
+        {emqttd_dashboard, 18083, [
             {acceptors, 4},
             {max_clients, 512}]}}
- ]}
-].     
+  ]}
+].
 ```
+
+## Build emqttd with plugins
+
+Put all the plugins you required to 'plugins/' folder of emqttd project, and then:
+
+```
+make
+make dist
+```
+
+## Load Plugin
+
+Use './bin/emqttd_ctl' to load/unload plugin, when emqttd broker started.
+
+```
+./bin/emqttd_ctl plugins load emqttd_plugin_demo
+./bin/emqttd_ctl plugins unload emqttd_plugin_demo
+```
+
+## Query Plugins
+
+'./bin/emqttd_ctl plugins list' to query all plugins.
 
 ## API
 
-emqttd:load_all_plugins() after emqttd application started...
+```
+%% Load all active plugins after broker started
+emqttd_plugins:load() 
 
-emqttd:load_plugin(Name)
+%% Load new plugin
+emqttd_plugins:load(Name)
 
-emqttd:unload_all_plugins() before emqttd application stopped?
+%% Unload all active plugins before broker stopped
+emqttd_plugins:unload()
 
-emqttd:unload_plugin(Name)
-
+%% Unload a plugin
+emqttd_plugins:load(Name)
+```
 
