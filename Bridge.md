@@ -30,7 +30,7 @@ cd emqttd2/ && ./bin/emqttd start
 ### 2. Create bridge on emqttd1
 
 ```
-cd emqttd1/ && ./bin/emqttd_ctl bridges start emqttd2@127.0.0.1 topic/# qos=2&suffix=/suffix
+cd emqttd1/ && ./bin/emqttd_ctl bridges start emqttd2@127.0.0.1 topic/# qos=2,prefix=abc/,suffix=/xyz
 ```
 
 Print if successfully:
