@@ -59,7 +59,11 @@ Then:
 ```
 git clone https://github.com/emqtt/emqttd.git
 
-cd emqttd && make && make dist
+cd emqttd
+
+git submodule update --init --recursive
+
+cd make && make dist
 ```
 
 ## Windows 
