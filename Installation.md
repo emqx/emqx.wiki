@@ -11,7 +11,7 @@ Download binary packages from [http://emqtt.io/downloads](http://emqtt.io/downlo
 And then:
 
 ```
-tar xvf emqttd-platform-0.x.y-beta.tgz && cd emqttd
+unzip emqttd-platform-0.x.y-beta.zip && cd emqttd
 ```
 
 ### Startup
