@@ -63,7 +63,7 @@ cd emqttd
 
 git submodule update --init --recursive
 
-cd make && make dist
+make && make dist
 ```
 
 ## Windows 
