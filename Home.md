@@ -37,6 +37,10 @@
 * [emqttd.init](emqttd.init)
 * [One Million Connections](One Million Connections)
 
+## Benchmark
+
+* [etc/emqttd.config for benchmark](emqttd.config)
+
 ## FAQ
 
 * [FAQ](FAQ)
