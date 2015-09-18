@@ -1,6 +1,6 @@
 ## 0.10.4 Benchmark (2015-09-18)
 
-CentOS6 server with 8 cores, 32g memory from qingcloud.com:
+8 cores, 32g memory CentOS6 server from qingcloud.com:
 
 ```
 200K Connections,
