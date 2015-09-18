@@ -40,6 +40,7 @@
 ## Benchmark
 
 * [etc/emqttd.config for benchmark](emqttd.config)
+* [etc/vm.args for benchmark](etc-vm.args-for-benchmark)
 
 ## FAQ
 
