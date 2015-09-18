@@ -2,11 +2,11 @@
 % -*- mode: erlang;erlang-indent-level: 4;indent-tabs-mode: nil -*-
 %% ex: ft=erlang ts=4 sw=4 et
 [{kernel,
-    [{start_timer, true},
-     {start_pg2, true}
+	[{start_timer, true},
+	 {start_pg2, true}
  ]},
  {sasl, [
-    {sasl_error_logger, {file, "log/emqttd_sasl.log"}}
+	{sasl_error_logger, {file, "log/emqttd_sasl.log"}}
  ]},
  {ssl, [
     %{versions, ['tlsv1.2', 'tlsv1.1']}
@@ -14,18 +14,18 @@
  {lager, [
     {colored, true},
     {async_threshold, 10000},
-    {error_logger_redirect, false},
-    {crash_log, "log/emqttd_crash.log"},
-    {handlers, [
-        {lager_file_backend, [
+	{error_logger_redirect, false},
+	{crash_log, "log/emqttd_crash.log"},
+	{handlers, [
+		{lager_file_backend, [
             {formatter_config, [time, " ", pid, " [",severity,"] ", message, "\n"]},
-            {file, "log/emqttd_error.log"},
-            {level, error},
-            {size, 104857600},
-            {date, "$D0"},
-            {count, 30}
-        ]}
-    ]}
+			{file, "log/emqttd_error.log"},
+			{level, error},
+			{size, 104857600},
+			{date, "$D0"},
+			{count, 30}
+		]}
+	]}
  ]},
  {esockd, [
     {logger, {lager, error}}
@@ -133,7 +133,7 @@
         %% PubSub
         {pubsub, [
             %% default should be scheduler numbers
-            %% {pool_size, 4}
+            {pool_size, 16}
         ]},
         %% Bridge
         {bridge, [
