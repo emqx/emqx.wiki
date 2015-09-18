@@ -39,6 +39,7 @@
 
 ## Benchmark
 
+* [benchmark for 0.10.4 release](benchmark-for-0.10.4-release)
 * [etc/emqttd.config for benchmark](etc-emqttd.config-for-benchmark)
 * [etc/vm.args for benchmark](etc-vm.args-for-benchmark)
 
