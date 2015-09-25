@@ -1,10 +1,10 @@
 ## Overview
 
-**Notice that 0.10.0 release with a new plugin architecture.**
+**Notice that 0.11.0 release use rebar to manage plugin's deps.**
 
 A plugin is just an erlang application that extends emqttd broker.
 
-The plugin application should be in "emqttd/plugins/" folder to build. 
+The plugin application should be put in "emqttd/plugins/" folder to build. 
 
 
 ## Plugin Project
@@ -15,7 +15,7 @@ Git submodule to compile emqttd_dashboard plugin with the broker, For example:
 
 ```
 git submodule add https://github.com/emqtt/emqttd_dashboard.git plugins/emqttd_dashboard
-make
+make && make dist
 ```
 
 ## plugin.config
@@ -30,6 +30,7 @@ For example, project structure of emqttd_dashboard plugin:
  ebin
  etc
  priv
+ rebar.config
  src
 ```
 
@@ -46,18 +47,31 @@ etc/plugin.config for emqttd_dashboard plugin:
 ].
 ```
 
-## Build emqttd with plugins
+## rebar.config
 
-Put all the plugins you required to 'plugins/' folder of emqttd project, and then:
+**Plugin should use 'rebar.config' to manage depencies**
+
+emqttd_plugin_pgsql plugin's rebar.config, for example:
 
 ```
-make
-make dist
+%% -*- erlang -*-
+
+{deps, [
+    {epgsql, ".*",{git, "https://github.com/epgsql/epgsql.git", {branch, "master"}}}
+]}.
+```
+
+## Build emqttd with plugins
+
+Put all the plugins you required in 'plugins/' folder of emqttd project, and then:
+
+```
+make && make dist
 ```
 
 ## Load Plugin
 
-Use './bin/emqttd_ctl' to load/unload plugin, when emqttd broker started.
+'./bin/emqttd_ctl' to load/unload plugin, when emqttd broker started.
 
 ```
 ./bin/emqttd_ctl plugins load emqttd_plugin_demo
