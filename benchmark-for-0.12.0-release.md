@@ -30,7 +30,7 @@ Benchmark with the new [emqtt_benchmark](https://github.com/emqtt/emqtt_benchmar
 -env ERTS_MAX_PORTS 409600
 ```
 
-### Publish 4K(msg/sec)
+### Publish 4K msg/sec
 
 Publish messages at the rate of 4K(msg/sec) on the server:
 
@@ -44,113 +44,121 @@ Create 50K concurrent connections and subscribe a test/%i topic on each node:
 
 ```
 ./emqtt_bench_sub -h server -p 1883 -c 50000 -i 10 -t test/%i -q 1
-
 ```
 
-And each node received 4k msg/sec. 
+And each node will receive 4k msg/sec. 
+
+## Benchmark Result
 
 ```
-200K Connections,
-200K Topics,
-200K Subscribers,
-10K+ Messages(Qos0)/Sec,
-20Mbps In/Out Traffic
+250K Connections,
+250K Topics,
+250K Subscribers,
+4K Qos1 Messages/Sec In,
+20K Qos1 Messages/Sec Out,
+8M+(bps) In, 40M+(bps) Out Traffic
 ```
 
 Consumed:
 
-```
-3g Memory
-600% CPU( ERL_FULLSWEEP_AFTER ???)
-```
-
-### ./bin/emqttd_ctl broker
+About 3.6G memory and 400+ CPU:
 
 ```
-sysdescr: Erlang MQTT Broker
-version: 0.10.4
-uptime: 46 minutes, 47 seconds
-datetime: 2015-09-18 14:20:45
+1855 root      20   0 6640m 3.6g 3636 S 430.0 11.6 134:22.47 beam.smp
 ```
 
-### ./bin/emqttd_ctl vm
+## ./bin/emqttd_ctl broker
 
 ```
-Load:
-  load1:0.08
-  load5:0.08
-  load15:0.07
-Memory:
-  total:2376320064
-  processes:1207095336
-  processes_used:1206601368
-  system:1169224728
-  atom:504409
-  atom_used:472338
-  binary:315397328
-  code:12818701
-  ets:449323168
-Process:
-  process_limit:1048576
-  process_count:397857
-IO:
-  max_fds:500000
+sysdescr  : Erlang MQTT Broker
+version   : 0.12.0
+uptime    : 47 minutes, 36 seconds
+datetime  : 2015-10-08 22:35:20
 ```
 
-### ./bin/emqttd_ctl stats
-```
-subscribers/max: 199439
-topics/count: 199471
-clients/count: 199429
-topics/max: 199473
-queues/count: 0
-sessions/count: 0
-sessions/max: 0
-queues/max: 0
-clients/max: 199439
-subscribers/count: 199437
-```
-
-### ./bin/emqttd_ctl metrics
+## ./bin/emqttd_ctl broker stats
 
 ```
-bytes/received: 771568337
-bytes/sent: 757716556
-messages/dropped: 4820
-messages/received: 15919837
-messages/retained: 2
-messages/sent: 15916669
-packets/connack: 195026
-packets/connect: 195089
-packets/disconnect: 0
-packets/pingreq: 0
-packets/pingresp: 10
-packets/publish/received: 15919836
-packets/publish/sent: 15916669
-packets/received: 16309943
-packets/sent: 16306716
-packets/suback: 195013
-packets/subscribe: 195017
-packets/unsuback: 0
-packets/unsubscribe: 0
+clients/count       : 250000
+clients/max         : 250040
+queues/count        : 0
+queues/max          : 0
+sessions/count      : 0
+sessions/max        : 0
+subscribers/count   : 250000
+subscribers/max     : 250001
+topics/count        : 50034
+topics/max          : 50035
 ```
 
-### ./bin/emqttd_ctl listeners
+## ./bin/emqttd_ctl listeners
 
 ```
-listener http:8083
-  acceptors: 4
-  max_clients: 64
-  current_clients: 0
-  shutdown_count: [{keepalive_timeout,1}]
-listener mqtt:1883
-  acceptors: 64
-  max_clients: 1000000
-  current_clients: 198793
-  shutdown_count: [{conn_closed,7},{timeout,21},{keepalive_timeout,765}]
-listener http:18083
-  acceptors: 4
-  max_clients: 512
-  current_clients: 4
-  shutdown_count: []
+listener on http:8083
+  acceptors       : 4
+  max_clients     : 64
+  current_clients : 0
+  shutdown_count  : []
+listener on mqtts:8883
+  acceptors       : 4
+  max_clients     : 512
+  current_clients : 0
+  shutdown_count  : []
+listener on mqtt:1883
+  acceptors       : 64
+  max_clients     : 1000000
+  current_clients : 250000
+  shutdown_count  : [{conn_closed,1257}]
+listener on http:18083
+  acceptors       : 4
+  max_clients     : 512
+  current_clients : 0
+  shutdown_count  : []
+```
+
+## ./bin/emqttd_ctl vm
+
+```
+cpu/load1               : 6.66
+cpu/load5               : 3.36
+cpu/load15              : 1.42
+memory/total            : 2927148320
+memory/processes        : 1685007952
+memory/processes_used   : 1684446592
+memory/system           : 1242140368
+memory/atom             : 520793
+memory/atom_used        : 519016
+memory/binary           : 381936664
+memory/code             : 14450447
+memory/ets              : 370218576
+process/limit           : 1048576
+process/count           : 500352
+io/max_fds              : 500000
+io/active_fds           : 87
+```
+
+## ./bin/emqttd_ctl recon node_stats
+
+```
+{[{process_count,500352},
+  {run_queue,332},
+  {error_logger_queue_len,0},
+  {memory_total,2946546888},
+  {memory_procs,1700159344},
+  {memory_atoms,519178},
+  {memory_bin,385076632},
+  {memory_ets,370218584}],
+ [{bytes_in,94022},
+  {bytes_out,339721},
+  {gc_count,1129},
+  {gc_words_reclaimed,1498826},
+  {reductions,2044055},
+  {scheduler_usage,[{1,1.0},
+                    {2,1.0},
+                    {3,1.0},
+                    {4,1.0},
+                    {5,1.0},
+                    {6,1.0},
+                    {7,1.0},
+                    {8,1.0}]}]}
 ```
