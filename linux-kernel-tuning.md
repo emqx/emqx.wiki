@@ -1,7 +1,6 @@
 ## Overview 
 
-Simple Linux Kernel Tuning for the broker to support one million concurrent connections.
-
+Simple Linux Kernel Tuning for one million concurrent connections benchmark.
 
 ## /etc/sysctl.conf
 
