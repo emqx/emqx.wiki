@@ -1,10 +1,10 @@
-## 0.12.0 Benchmark (2015-10-08)
+# 0.12.0 Benchmark (2015-10-08)
 
 Benchmark with the new [emqtt_benchmark](https://github.com/emqtt/emqtt_benchmark) tool.
 
-### 1 CentOS6 Server(8 Core and 32G Memory)
+## 1 CentOS6 Server(8 Core and 32G Memory)
 
-#### etc/vm.args:
+### etc/vm.args:
 
 ```
 ## Enable kernel poll and a few async threads
@@ -30,7 +30,7 @@ Benchmark with the new [emqtt_benchmark](https://github.com/emqtt/emqtt_benchmar
 -env ERTS_MAX_PORTS 409600
 ```
 
-#### Publish 4K(msg/sec)
+### Publish 4K(msg/sec)
 
 Publish messages at the rate of 4K(msg/sec) on the server:
 
@@ -38,7 +38,7 @@ Publish messages at the rate of 4K(msg/sec) on the server:
 ./emqtt_bench_pub -h localhost -c 40 -i 10 -I 10 -t test/%i -q 1
 ```
 
-### 5 Client Nodes(2 Core and 4G Memory)
+## 5 Client Nodes(2 Core and 4G Memory)
 
 Create 50K concurrent connections and subscribe a test/%i topic on each node:
 
@@ -46,6 +46,8 @@ Create 50K concurrent connections and subscribe a test/%i topic on each node:
 ./emqtt_bench_sub -h server -p 1883 -c 50000 -i 10 -t test/%i -q 1
 
 ```
+
+And each node received 4k msg/sec. 
 
 ```
 200K Connections,
