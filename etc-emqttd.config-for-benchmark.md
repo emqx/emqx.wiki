@@ -13,10 +13,11 @@
  ]},
  {lager, [
     {colored, true},
-    {async_threshold, 10000},
+    {async_threshold, 5000},
 	{error_logger_redirect, false},
 	{crash_log, "log/emqttd_crash.log"},
 	{handlers, [
+		%%{lager_console_backend, info},
 		{lager_file_backend, [
             {formatter_config, [time, " ", pid, " [",severity,"] ", message, "\n"]},
 			{file, "log/emqttd_error.log"},
@@ -73,6 +74,8 @@
         ]},
         %% Client
         {client, [
+            %% Socket is connected, but no 'CONNECT' packet received
+            {idle_timeout, 10} %% seconds
             %TODO: Network ingoing limit
             %{ingoing_rate_limit, '64KB/s'}
             %TODO: Reconnet control
@@ -83,14 +86,11 @@
             %% 0 means no limit
             {max_inflight, 100},
 
-            %% Max retries for unack Qos1/2 messages
-            {unack_retries, 3},
-
-            %% Retry after 4, 8, 16 seconds
-            {unack_timeout, 4},
+            %% Retry interval for redelivering QoS1/2 messages.
+            {unack_retry_interval, 60},
 
             %% Awaiting PUBREL Timeout
-            {await_rel_timeout, 8},
+            {await_rel_timeout, 20},
 
             %% Max Packets that Awaiting PUBREL, 0 means no limit
             {max_awaiting_rel, 0},
@@ -133,7 +133,7 @@
         %% PubSub
         {pubsub, [
             %% default should be scheduler numbers
-            {pool_size, 16}
+            %% {pool_size, 8}
         ]},
         %% Bridge
         {bridge, [
@@ -169,17 +169,33 @@
     {listeners, [
         {mqtt, 1883, [
             %% Size of acceptor pool
-            {acceptors, 64},
+            {acceptors, 16},
             %% Maximum number of concurrent clients
-            {max_clients, 1000000},
+            {max_clients, 8192},
             %% Socket Access Control
             {access, [{allow, all}]},
             %% Socket Options
             {sockopts, [
-                {backlog, 1024}
+                {backlog, 512}
                 %Set buffer if hight thoughtput
                 %{recbuf, 4096},
                 %{sndbuf, 4096}
+                %{buffer, 4096},
+            ]}
+        ]},
+        {mqtts, 8883, [
+            %% Size of acceptor pool
+            {acceptors, 4},
+            %% Maximum number of concurrent clients
+            {max_clients, 512},
+            %% Socket Access Control
+            {access, [{allow, all}]},
+            %% SSL certificate and key files
+            {ssl, [{certfile, "etc/ssl/ssl.crt"},
+                   {keyfile,  "etc/ssl/ssl.key"}]},
+            %% Socket Options
+            {sockopts, [
+                {backlog, 1024}
                 %{buffer, 4096},
             ]}
         ]},
