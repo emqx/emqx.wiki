@@ -104,7 +104,7 @@ packets/unsuback        : 0
 packets/unsubscribe     : 0
 ```
 
-## Cluster with other node
+## Cluster with another node
 
 ```
 feng$ ./bin/emqttd_ctl cluster emqttd@host2 
