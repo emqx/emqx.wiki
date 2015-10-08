@@ -1,40 +1,57 @@
 ## Overview
 
-'./bin/emqttd_ctl' command could be used to query and administrate emqttd broker.
+'./bin/emqttd_ctl' could be used to query and administrate emqttd broker.
 
 ```sh
-iMac:emqttd feng$ ./bin/emqttd_ctl
+$ ./bin/emqttd_ctl
 Usage: emqttd_ctl
-  status                        #query broker status
-  vm [ load | memory | process | io ]    #query load, memory, process and io of erlang vm
-  broker                        #query broker version, uptime and description
-  stats                         #query broker statistics of clients, topics, subscribers
-  metrics                       #query broker metrics
-  cluster [<Node>]              #query or cluster nodes
-  ----------------------------------------------------------------
-  plugins list                  #query loaded plugins
-  plugins load <Plugin>         #load plugin
-  plugins unload <Plugin>       #unload plugin
-  ----------------------------------------------------------------
-  bridges list                  #query bridges
-  bridges start <Node> <Topic>  #start bridge
-  bridges stop <Node> <Topic>   #stop bridge
-  ----------------------------------------------------------------
-  useradd <Username> <Password> #add user
-  userdel <Username>            #delete user
-  ----------------------------------------------------------------
-  listeners                     #query broker listeners
-  ----------------------------------------------------------------
-  trace list                    #query all traces
-  trace client <ClientId> <LogFile>   #trace client with ClientId
-  trace client <ClientId> off         #stop to trace client
-  trace topic <Topic> <LogFile>       #trace topic with Topic
-  trace topic <Topic> off             #stop to trace Topic
+--------------------------------------------------------------------------------
+status                                  #query broker status
+--------------------------------------------------------------------------------
+broker                                  #query broker version, uptime and description
+broker pubsub                           #query process_info of pubsub
+borker stats                            #query broker statistics of clients, topics, subscribers
+broker metrics                          #query broker metrics
+--------------------------------------------------------------------------------
+cluster [<Node>]                        #cluster with node, query cluster info
+--------------------------------------------------------------------------------
+clients list                            #list all clients
+clients show <ClientId>                 #show a client
+clients kick <ClientId>                 #kick a client
+--------------------------------------------------------------------------------
+sessions list                           #list all sessions
+sessions list persistent                #list all persistent sessions
+sessions list transient                 #list all transient sessions
+sessions show <ClientId>                #show a session
+--------------------------------------------------------------------------------
+plugins list                            #query loaded plugins
+plugins load <Plugin>                   #load plugin
+plugins unload <Plugin>                 #unload plugin
+--------------------------------------------------------------------------------
+bridges list                            #query bridges
+bridges options                         #bridge options
+bridges start <Node> <Topic>            #start bridge
+bridges start <Node> <Topic> <Options>  #start bridge with options
+bridges stop <Node> <Topic>             #stop bridge
+--------------------------------------------------------------------------------
+vm all                                  #query info of erlang vm
+vm load                                 #query load of erlang vm
+vm memory                               #query memory of erlang vm
+vm process                              #query process of erlang vm
+vm io                                   #queue io of erlang vm
+--------------------------------------------------------------------------------
+mnesia                                  #mnesia system info
+--------------------------------------------------------------------------------
+trace list                              #query all traces
+trace client <ClientId> <LogFile>       #trace client with ClientId
+trace client <ClientId> off             #stop to trace client
+trace topic <Topic> <LogFile>           #trace topic with Topic
+trace topic <Topic> off                 #stop to trace Topic
+--------------------------------------------------------------------------------
+listeners                               #query broker listeners
 ```
 
-## Query Status
-
-'./bin/emqttd_ctl status' to query running status of broker.
+## './bin/emqttd_ctl status' to query alive status of the broker
 
 ```sh
 feng$ ./bin/emqttd_ctl status
@@ -42,44 +59,119 @@ Node 'emqttd@127.0.0.1' is started
 emqttd is running
 ```
 
-## Query Stats
+## './bin/emqttd_ctl broker stats' to query broker stats
 
-'./bin/emqttd_ctl stats' to query clients, sessions, topics and subscribers statistics of broker.
+ Query clients, sessions, topics and subscribers statistics of broker.
 
 ```sh
-feng$ ./bin/emqttd_ctl stats
-subscribers/max: 0
-topics/count: 31
-clients/count: 0
-sessions/count: 0
-sessions/max: 0
-clients/max: 0
-subscribers/count: 0
+feng$ ./bin/emqttd_ctl broker stats
+clients/count       : 0
+clients/max         : 0
+queues/count        : 0
+queues/max          : 0
+sessions/count      : 0
+sessions/max        : 0
+subscribers/count   : 0
+subscribers/max     : 0
+topics/count        : 34
+topics/max          : 34
 ```
 
-## Query Metrics
+## './bin/emqttd_ctl broker metrics' to query metrics
 
-'./bin/emqttd_ctl metrics' to query bytes, packets and messages metrics of broker.
+Query bytes, packets and messages published/received of broker.
 
 ```sh
-bytes/received: 0
-bytes/sent: 0
-messages/dropped: 124
-messages/received: 0
-messages/retained/count: 2
-messages/sent: 0
-messages/stored/count: 0
-packets/connack: 0
-packets/connect: 0
-packets/disconnect: 0
-packets/pingreq: 0
-packets/pingresp: 0
+bytes/received          : 0
+bytes/sent              : 0
+messages/dropped        : 478
+messages/received       : 0
+messages/retained       : 2
+messages/sent           : 0
+packets/connack         : 0
+packets/connect         : 0
+packets/disconnect      : 0
+packets/pingreq         : 0
+packets/pingresp        : 0
 packets/publish/received: 0
-packets/publish/sent: 0
-packets/received: 0
-packets/sent: 0
-packets/suback: 0
-packets/subscribe: 0
-packets/unsuback: 0
-packets/unsubscribe: 0
+packets/publish/sent    : 0
+packets/received        : 0
+packets/sent            : 0
+packets/suback          : 0
+packets/subscribe       : 0
+packets/unsuback        : 0
+packets/unsubscribe     : 0
+```
+
+## './bin/emqttd_ctl cluster' to cluster with other node
+
+```
+cluster [<Node>]                        #cluster with node, query cluster info
+```
+
+## './bin/emqttd_ctl clients' to admin clients
+
+```
+clients list                            #list all clients
+clients show <ClientId>                 #show a client
+clients kick <ClientId>                 #kick a client
+```
+
+## './bin/emqttd_ctl sessions' to query sessions
+
+```
+sessions list                           #list all sessions
+sessions list persistent                #list all persistent sessions
+sessions list transient                 #list all transient sessions
+sessions show <ClientId>                #show a session
+```
+
+## './bin/emqttd_ctl plugins' to manage plugins
+
+```
+plugins list                            #query loaded plugins
+plugins load <Plugin>                   #load plugin
+plugins unload <Plugin>                 #unload plugin
+```
+
+## './bin/emqttd_ctl bridges' to manage bridges
+
+```
+bridges list                            #query bridges
+bridges options                         #bridge options
+bridges start <Node> <Topic>            #start bridge
+bridges start <Node> <Topic> <Options>  #start bridge with options
+bridges stop <Node> <Topic>             #stop bridge
+```
+
+## './bin/emqttd_ctl vm' to query Erlang VM
+
+```
+vm all                                  #query info of erlang vm
+vm load                                 #query load of erlang vm
+vm memory                               #query memory of erlang vm
+vm process                              #query process of erlang vm
+vm io                                   #queue io of erlang vm
+```
+
+## './bin/emqttd_ctl mnesia' to query mnesia
+
+```
+mnesia                                  #mnesia system info
+```
+
+## './bin/emqttd_ctl trace' to trace clients or topics
+
+```
+trace list                              #query all traces
+trace client <ClientId> <LogFile>       #trace client with ClientId
+trace client <ClientId> off             #stop to trace client
+trace topic <Topic> <LogFile>           #trace topic with Topic
+trace topic <Topic> off                 #stop to trace Topic
+```
+
+## './bin/emqttd_ctl listeners' to query TCP listeners
+
+```
+listeners                               #query broker listeners
 ```
