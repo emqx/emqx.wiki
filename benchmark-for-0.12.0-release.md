@@ -59,9 +59,7 @@ And each node will receive 4k msg/sec.
 8M+(bps) In, 40M+(bps) Out Traffic
 ```
 
-Consumed:
-
-About 3.6G memory and 400+ CPU:
+Consumed about 3.6G memory and 400+ CPU:
 
 ```
 1855 root      20   0 6640m 3.6g 3636 S 430.0 11.6 134:22.47 beam.smp
