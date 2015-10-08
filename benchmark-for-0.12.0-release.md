@@ -38,7 +38,7 @@ Publish messages at the rate of 4K(msg/sec) on the server:
 ./emqtt_bench_pub -h localhost -c 40 -i 10 -I 10 -t test/%i -q 1
 ```
 
-## 5 Client Nodes(2 Core and 4G Memory)
+## Five Test Nodes(2 Core and 4G Memory)
 
 Create 50K concurrent connections and subscribe a test/%i topic on each node:
 
