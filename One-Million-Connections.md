@@ -36,7 +36,7 @@ Notice: restart server after tune the kernel parameters.
 +A 64
 
 ## max process numbers
-+P 1000000
++P 2000000
 
 ## Increase number of concurrent ports/sockets
 -env ERL_MAX_PORTS 1000000
