@@ -21,7 +21,10 @@
 +A 64
 
 ## max process numbers
-+P 1048576
++P 2097152
+
+## Sets the maximum number of simultaneously existing ports for this system
++Q 1048576
 
 ## max atom number
 ## +t
