@@ -19,5 +19,5 @@ net.core.somaxconn = 65536
 *		 hard	nofile		1000000
 ```
 
-Notice: restart server after the kernel parameters changed.
+Notice: **restart server after the kernel parameters changed.**
 
