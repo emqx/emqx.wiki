@@ -51,7 +51,7 @@ trace topic <Topic> off                 #stop to trace Topic
 listeners                               #query broker listeners
 ```
 
-## './bin/emqttd_ctl status' to query alive status of the broker
+## Query alive status of the broker
 
 ```sh
 feng$ ./bin/emqttd_ctl status
@@ -59,9 +59,9 @@ Node 'emqttd@127.0.0.1' is started
 emqttd is running
 ```
 
-## './bin/emqttd_ctl broker stats' to query broker stats
+## Query broker stats
 
- Query clients, sessions, topics and subscribers statistics of broker.
+Query clients, sessions, topics and subscribers statistics of broker.
 
 ```sh
 feng$ ./bin/emqttd_ctl broker stats
@@ -77,11 +77,12 @@ topics/count        : 34
 topics/max          : 34
 ```
 
-## './bin/emqttd_ctl broker metrics' to query metrics
+## Query broker metrics
 
 Query bytes, packets and messages published/received of broker.
 
 ```sh
+feng$ ./bin/emqttd_ctl broker metrics
 bytes/received          : 0
 bytes/sent              : 0
 messages/dropped        : 478
@@ -103,40 +104,48 @@ packets/unsuback        : 0
 packets/unsubscribe     : 0
 ```
 
-## './bin/emqttd_ctl cluster' to cluster with other node
+## Cluster with other node
 
 ```
-cluster [<Node>]                        #cluster with node, query cluster info
+feng$ ./bin/emqttd_ctl cluster emqttd@host2 
 ```
 
-## './bin/emqttd_ctl clients' to admin clients
+## Query or kick clients
 
 ```
+feng$ ./bin/emqttd_ctl clients
+
 clients list                            #list all clients
 clients show <ClientId>                 #show a client
 clients kick <ClientId>                 #kick a client
 ```
 
-## './bin/emqttd_ctl sessions' to query sessions
+## Query sessions
 
 ```
+feng$ ./bin/emqttd_ctl sessions
+
 sessions list                           #list all sessions
 sessions list persistent                #list all persistent sessions
 sessions list transient                 #list all transient sessions
 sessions show <ClientId>                #show a session
 ```
 
-## './bin/emqttd_ctl plugins' to manage plugins
+## Manage plugins
 
 ```
+feng$ ./bin/emqttd_ctl plugins
+
 plugins list                            #query loaded plugins
 plugins load <Plugin>                   #load plugin
 plugins unload <Plugin>                 #unload plugin
 ```
 
-## './bin/emqttd_ctl bridges' to manage bridges
+## Manage bridges
 
 ```
+feng$ ./bin/emqttd_ctl bridges
+
 bridges list                            #query bridges
 bridges options                         #bridge options
 bridges start <Node> <Topic>            #start bridge
@@ -144,9 +153,11 @@ bridges start <Node> <Topic> <Options>  #start bridge with options
 bridges stop <Node> <Topic>             #stop bridge
 ```
 
-## './bin/emqttd_ctl vm' to query Erlang VM
+## Query Erlang VM
 
 ```
+/bin/emqttd_ctl vm help
+
 vm all                                  #query info of erlang vm
 vm load                                 #query load of erlang vm
 vm memory                               #query memory of erlang vm
@@ -154,15 +165,34 @@ vm process                              #query process of erlang vm
 vm io                                   #queue io of erlang vm
 ```
 
-## './bin/emqttd_ctl mnesia' to query mnesia
+## Mnesia system info
 
 ```
-mnesia                                  #mnesia system info
+feng$ ./bin/emqttd_ctl mnesia
+
+===> System info in version "4.12.5", debug level = none <===
+opt_disc. Directory "/Users/feng/Releases/emqttd/rel/emqttd/data/mnesia/emqttd@127.0.0.1" is used.
+use fallback at restart = false
+running db nodes   = ['emqttd@127.0.0.1']
+stopped db nodes   = []
+master node tables = []
+remote             = []
+ram_copies         = [queue,retained,session,subscriber,topic,trie,trie_node]
+disc_copies        = [mqtt_admin,schema]
+disc_only_copies   = []
+[{'emqttd@127.0.0.1',disc_copies}] = [schema,mqtt_admin]
+[{'emqttd@127.0.0.1',ram_copies}] = [trie,trie_node,session,retained,queue,
+                                     topic,subscriber]
+45 transactions committed, 1 aborted, 0 restarted, 17 logged to disc
+0 held locks, 0 in queue; 0 local transactions, 0 remote
+0 transactions waits for other nodes: []
 ```
 
-## './bin/emqttd_ctl trace' to trace clients or topics
+## Trace clients or topics
 
 ```
+feng$ ./bin/emqttd_ctl trace
+
 trace list                              #query all traces
 trace client <ClientId> <LogFile>       #trace client with ClientId
 trace client <ClientId> off             #stop to trace client
@@ -170,8 +200,28 @@ trace topic <Topic> <LogFile>           #trace topic with Topic
 trace topic <Topic> off                 #stop to trace Topic
 ```
 
-## './bin/emqttd_ctl listeners' to query TCP listeners
+## TCP listeners and statistics
 
 ```
-listeners                               #query broker listeners
+feng$ ./bin/emqttd_ctl listeners
+listener on http:8083
+  acceptors       : 4
+  max_clients     : 64
+  current_clients : 0
+  shutdown_count  : []
+listener on mqtts:8883
+  acceptors       : 4
+  max_clients     : 512
+  current_clients : 0
+  shutdown_count  : []
+listener on mqtt:1883
+  acceptors       : 16
+  max_clients     : 8192
+  current_clients : 0
+  shutdown_count  : []
+listener on http:18083
+  acceptors       : 4
+  max_clients     : 512
+  current_clients : 0
+  shutdown_count  : []
 ```
