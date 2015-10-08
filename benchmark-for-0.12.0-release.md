@@ -2,7 +2,7 @@
 
 Benchmark with the new [emqtt_benchmark](https://github.com/emqtt/emqtt_benchmark) tool.
 
-## 1 CentOS6 Server(8 Core and 32G Memory)
+## One CentOS6 Server(8 Core and 32G Memory)
 
 ### etc/vm.args:
 
