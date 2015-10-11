@@ -10,7 +10,7 @@ status                                  #query broker status
 --------------------------------------------------------------------------------
 broker                                  #query broker version, uptime and description
 broker pubsub                           #query process_info of pubsub
-borker stats                            #query broker statistics of clients, topics, subscribers
+broker stats                            #query broker statistics of clients, topics, subscribers
 broker metrics                          #query broker metrics
 --------------------------------------------------------------------------------
 cluster [<Node>]                        #cluster with node, query cluster info
