@@ -1,1 +1,1 @@
-Version: 0.10.4(Draft)  Author: Feng Lee <feng@emqtt.io>
+Version: 0.12.0(Draft)  Author: Feng Lee <feng@emqtt.io>
