@@ -23,34 +23,34 @@ net.core.somaxconn = 65536
 Copy from issue #176:
 
 ```
-  fs.file-max = 999999
+fs.file-max = 999999
 
-  net.core.somaxconn = 65000
-  net.core.rmem_max = 16777216
-  net.core.wmem_max = 16777216
-  net.core.rmem_default = 16777216
-  net.core.wmem_default = 16777216
-  net.core.optmem_max = 2048000
-  net.core.netdev_max_backlog = 50000
+net.core.somaxconn = 65000
+net.core.rmem_max = 16777216
+net.core.wmem_max = 16777216
+net.core.rmem_default = 16777216
+net.core.wmem_default = 16777216
+net.core.optmem_max = 2048000
+net.core.netdev_max_backlog = 50000
 
-  net.ipv4.tcp_rmem = 4096 4096 16777216
-  net.ipv4.tcp_wmem = 4096 4096 16777216
-  net.ipv4.tcp_max_syn_backlog = 30000
-  net.ipv4.tcp_max_tw_buckets = 2000000
-  net.ipv4.tcp_tw_reuse = 1
-  net.ipv4.tcp_fin_timeout = 10
-  net.ipv4.conf.all.send_redirects = 0
-  net.ipv4.conf.all.accept_redirects = 0
-  net.ipv4.conf.all.accept_source_route = 0
-  net.ipv4.tcp_slow_start_after_idle = 0
-  net.ipv4.ip_local_port_range = 8000 65535
+net.ipv4.tcp_rmem = 4096 4096 16777216
+net.ipv4.tcp_wmem = 4096 4096 16777216
+net.ipv4.tcp_max_syn_backlog = 30000
+net.ipv4.tcp_max_tw_buckets = 2000000
+net.ipv4.tcp_tw_reuse = 1
+net.ipv4.tcp_fin_timeout = 10
+net.ipv4.conf.all.send_redirects = 0
+net.ipv4.conf.all.accept_redirects = 0
+net.ipv4.conf.all.accept_source_route = 0
+net.ipv4.tcp_slow_start_after_idle = 0
+net.ipv4.ip_local_port_range = 8000 65535
 
-  net.netfilter.nf_conntrack_max = 1000000
-  net.netfilter.nf_conntrack_tcp_timeout_time_wait = 30
+net.netfilter.nf_conntrack_max = 1000000
+net.netfilter.nf_conntrack_tcp_timeout_time_wait = 30
 
-  vm.min_free_kbytes = 65536
-  vm.swappiness = 0
-  vm.overcommit_memory = 1
+vm.min_free_kbytes = 65536
+vm.swappiness = 0
+vm.overcommit_memory = 1
 ```
 
 ## Kernel/Network Tunings from my benchmark server
