@@ -53,6 +53,26 @@ vm.swappiness = 0
 vm.overcommit_memory = 1
 ```
 
+## Kernel/Network Tunings from @galvezlj
+
+Server side:
+```
+fs.file-max = 1000000
+net.core.somaxconn = 65536
+net.ipv4.ip_local_port_range = 500 65535
+net.nf_conntrack_max = 1000000
+net.netfilter.nf_conntrack_max = 1000000
+net.ipv4.tcp_rmem = 4096 4096 16777216
+net.ipv4.tcp_wmem = 4096 4096 16777216
+```
+
+Client side:
+
+```
+sysctl -w net.ipv4.ip_local_port_range="500 65535"
+echo 1000000 > /proc/sys/fs/nr_open
+```
+
 ## Kernel/Network Tunings from my benchmark server
 
 ```
