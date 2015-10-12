@@ -140,6 +140,17 @@ Topic            | Description
 ${alarmId}/alert | New Alarm
 ${alarmId}/clear | Clear Alarm
 
+## Sysmon
+
+Start with '$SYS/brokers/${node}/sysmon/'
+
+Topic            | Description
+-----------------|-------------------
+long_gc          | Long GC Warning
+long_schedule    | Long Schedule
+large_heap       | Large Heap Warning
+busy_port        | Busy Port Warning
+busy_dist_port   | Busy Dist Port
 
 ## VM Load Topics
 
@@ -150,7 +161,6 @@ Topic            | Description
 memory/*         | TODO
 cpu/*            | TODO
 processes/*      | TODO
-
 
 ## Sys Interval
 
