@@ -125,6 +125,8 @@
 
         %% Retained messages
         {retained, [
+            %% Expired after seconds, never expired if 0
+            {expired_after, 0},
             %% Max number of retained messages
             {max_message_num, 100000},
             %% Max Payload Size of retained message
@@ -230,7 +232,29 @@
                 %{buffer, 4096},
             ]}
         ]}
-    ]}
+    ]},
+
+    %% Erlang System Monitor
+    {sysmon, [
+
+        %% Long GC, don't monitor in production mode for:
+        %% https://github.com/erlang/otp/blob/feb45017da36be78d4c5784d758ede619fa7bfd3/erts/emulator/beam/erl_gc.c#L421
+        {long_gc, false},
+
+        %% Long Schedule(ms)
+        {long_schedule, 50},
+
+        %% 8M words. 32MB on 32-bit VM, 64MB on 64-bit VM.
+        %% 8 * 1024 * 1024
+        {large_heap, 8388608},
+
+        %% Busy Port
+        {busy_port, true},
+
+        %% Busy Dist Port
+        {busy_dist_port, true}
+
+      ]}
  ]}
 ].
 ```
