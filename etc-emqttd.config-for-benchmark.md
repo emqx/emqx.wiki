@@ -75,7 +75,7 @@
         %% Client
         {client, [
             %% Socket is connected, but no 'CONNECT' packet received
-            {idle_timeout, 10} %% seconds
+            {idle_timeout, 20} %% seconds
             %TODO: Network ingoing limit
             %{ingoing_rate_limit, '64KB/s'}
             %TODO: Reconnet control
@@ -108,10 +108,10 @@
             %% or inflight window is full.
             {max_length, 100},
 
-            %% Low-water mark of queued messsages
+            %% Low-water mark of queued messages
             {low_watermark, 0.2},
 
-            %% High-water mark of queued messsages
+            %% High-water mark of queued messages
             {high_watermark, 0.6},
 
             %% Queue Qos0 messages?
@@ -135,7 +135,7 @@
         %% PubSub
         {pubsub, [
             %% default should be scheduler numbers
-            %% {pool_size, 8}
+            {pool_size, 16}
         ]},
         %% Bridge
         {bridge, [
@@ -171,14 +171,14 @@
     {listeners, [
         {mqtt, 1883, [
             %% Size of acceptor pool
-            {acceptors, 16},
+            {acceptors, 64},
             %% Maximum number of concurrent clients
-            {max_clients, 8192},
+            {max_clients, 1000000},
             %% Socket Access Control
             {access, [{allow, all}]},
             %% Socket Options
             {sockopts, [
-                {backlog, 512}
+                {backlog, 1024}
                 %Set buffer if hight thoughtput
                 %{recbuf, 4096},
                 %{sndbuf, 4096}
