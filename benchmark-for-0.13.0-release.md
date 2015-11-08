@@ -87,7 +87,7 @@ And each node will receive 4k msg/sec.
 12M+(bps) In, 56M+(bps) Out Traffic
 ```
 
-Consumed about 3.3G memory and 400+ CPU.
+Consumed about 3.0G memory and 400+ CPU.
 
 ## ./bin/emqttd_ctl broker
 
