@@ -44,7 +44,7 @@ emqttd provide three authentication methods by defualt:
 Load user with './bin/emqttd_ctl useradd' command.
 
 ```sh
-./bin/emqttd_ctl useradd <Username> <Password>
+./bin/emqttd_ctl users add <Username> <Password>
 ```
 
 ## Authentication with clientId and ipaddress
