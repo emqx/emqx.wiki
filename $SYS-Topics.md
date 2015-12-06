@@ -140,6 +140,19 @@ Topic            | Description
 ${alarmId}/alert | New Alarm
 ${alarmId}/clear | Clear Alarm
 
+## Log
+
+'$SYS/brokers/${node}/logs/${severity}'
+
+Severity   |  Description
+-----------|-------------------
+debug      | Debug Log
+info       | Info Log
+notice     | Notice Log
+warning    | Warning Log
+error      | Error Log
+critical   | Critical Log
+
 ## Sysmon
 
 Start with '$SYS/brokers/${node}/sysmon/'
