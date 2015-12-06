@@ -74,8 +74,8 @@ sessions/max     | max number of sessions
 
 Topic             | Description
 ------------------|------------
-subscribers/count | count of current subscribers
-subscribers/max   | max number of subscribers
+subscriptions/count | count of current subscriptions
+subscriptions/max   | max number of subscriptions
 
 ### Topic Stats
 
@@ -151,6 +151,20 @@ long_schedule    | Long Schedule
 large_heap       | Large Heap Warning
 busy_port        | Busy Port Warning
 busy_dist_port   | Busy Dist Port
+
+## Log
+
+'$SYS/brokers/${node}/log/${severity}'
+
+Severity    | Description
+------------|-------------------
+debug       | Debug
+info        | Info Log
+notice      | Notice Log
+warning     | Warning Log
+error       | Error Log
+critical    | Critical Log
+alert       | Alert Log
 
 ## VM Load Topics
 
