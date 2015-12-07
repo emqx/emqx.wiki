@@ -98,6 +98,6 @@ emqttd_plugins:load(Name)
 emqttd_plugins:unload()
 
 %% Unload a plugin
-emqttd_plugins:load(Name)
+emqttd_plugins:unload(Name)
 ```
 
