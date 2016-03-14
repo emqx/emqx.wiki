@@ -32,10 +32,6 @@
 * [Event Design](Event Design)
 * [Hooks Design](Hooks Design)
 
-## Admin Guide
-
-* [emqttd.init](emqttd.init)
-
 ## Benchmark
 
 * [benchmark for 0.13.0 release](benchmark-for-0.13.0-release)
@@ -44,7 +40,3 @@
 * [etc/emqttd.config for benchmark](etc-emqttd.config-for-benchmark)
 * [etc/vm.args for benchmark](etc-vm.args-for-benchmark)
 * [linux kernel tuning](linux-kernel-tuning)
-
-## FAQ
-
-* [FAQ](FAQ)
