@@ -6,6 +6,6 @@
 * **[Bridge](http://docs.emqtt.com/en/latest/bridge.html)**
 * **[User Guide](http://docs.emqtt.com/en/latest/guide.html)**
 * **[Design Guide](http://docs.emqtt.com/en/latest/design.html)**
-* **[Command Line](http://docs.emqtt.com/en/latest/commands.html)**
+* **[Commands](http://docs.emqtt.com/en/latest/commands.html)**
 * **[Plugins](http://docs.emqtt.com/en/latest/plugins.html)**
 * **[Tuning Guide](http://docs.emqtt.com/en/latest/tune.html)**
