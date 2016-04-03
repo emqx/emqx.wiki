@@ -1,5 +1,5 @@
-* [Home](https://github.com/emqtt/emqttd/wiki)
-* [Get Started](http://docs.emqtt.com/en/latest/getstarted.html)
+* **[Home](https://github.com/emqtt/emqttd/wiki)**
+* **[Get Started](http://docs.emqtt.com/en/latest/getstarted.html)**
 * [Installation](http://docs.emqtt.com/en/latest/install.html)
 * [Configuration](http://docs.emqtt.com/en/latest/config.html)
 * [Clustering](http://docs.emqtt.com/en/latest/cluster.html)
