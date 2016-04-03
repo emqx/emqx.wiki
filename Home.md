@@ -73,7 +73,7 @@ Sensors, Mobiles, Web Browsers and Application Servers could be connected by emq
   * [Hooks Design](http://docs.emqtt.com/en/latest/design.html#hooks-design)
   * [Plugin Design](http://docs.emqtt.com/en/latest/design.html#plugin-design)
 
-* **[Command Line](http://docs.emqtt.com/en/latest/commands.html)**
+* **[Commands](http://docs.emqtt.com/en/latest/commands.html)**
   * [status](http://docs.emqtt.com/en/latest/commands.html#status)
   * [broker](http://docs.emqtt.com/en/latest/commands.html#broker)
   * [cluster](http://docs.emqtt.com/en/latest/commands.html#cluster)
