@@ -30,7 +30,7 @@ Sensors, Mobiles, Web Browsers and Application Servers could be connected by emq
   * [Installing on Mac OS X](http://docs.emqtt.com/en/latest/install.html#installing-on-mac-os-x)
   * [Installing on Windows](http://docs.emqtt.com/en/latest/install.html#installing-on-windows)
   * [Installing From Source](http://docs.emqtt.com/en/latest/install.html#installing-from-source)
-  * [TCP Ports Occupied](http://docs.emqtt.com/en/latest/install.html#tcp-ports-occupied)
+  * [TCP Ports Used](http://docs.emqtt.com/en/latest/install.html#tcp-ports-used)
   * [Quick Setup](http://docs.emqtt.com/en/latest/install.html#quick-setup)
   * [/etc/init.d/emqttd](http://docs.emqtt.com/en/latest/install.html#etc-init-d-emqttd)
 
