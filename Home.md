@@ -79,6 +79,7 @@ Sensors, Mobiles, Web Browsers and Application Servers could be connected by emq
   * [cluster](http://docs.emqtt.com/en/latest/commands.html#cluster)
   * [clients](http://docs.emqtt.com/en/latest/commands.html#clients)
   * [sessions](http://docs.emqtt.com/en/latest/commands.html#sessions)
+  * [routes](http://docs.emqtt.com/en/latest/commands.html#routes)
   * [topics](http://docs.emqtt.com/en/latest/commands.html#topics)
   * [subscriptions](http://docs.emqtt.com/en/latest/commands.html#subscriptions)
   * [plugins](http://docs.emqtt.com/en/latest/commands.html#plugins)
