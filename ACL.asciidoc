@@ -1,0 +1,4 @@
+%%允许订阅与C相关的控制消息：有来自平台的通用消息、有来自平台的专属控制消息
+	{allow,{user,'C',subscribe,['/bnog/wifi/8266/C/#']}
+	%%允许发布自己的状态
+	{allow,{user,'C',publish,['/bnog/wifi/8266/C/status']}  
