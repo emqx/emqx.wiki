@@ -5,7 +5,7 @@ emqttd(Erlang MQTT Broker) is a massively scalable and clusterable MQTT V3.1/V3.
 emqttd is fully open source and licensed under the Apache Version 2.0. emqttd implements both MQTT V3.1 and V3.1.1 protocol specifications, and supports WebSocket, STOMP, SockJS, CoAP and MQTT-SN at the same time.
 
 --
-![emqttd](http://docs.emqtt.com/en/latest/_images/emqtt.png)
+![emqttd](http://emqtt.io/static/img/overview.png)
 --
 
 The emqttd project provides a scalable, enterprise grade, extensible open-source MQTT broker for IoT, M2M, Smart Hardware, Mobile Messaging and HTML5 Web Messaging Applications.
