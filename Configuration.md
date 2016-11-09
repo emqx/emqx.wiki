@@ -171,7 +171,7 @@ This is the main configuration file for emqttd broker. You could configure authe
             %% Max number of retained messages
             {max_message_num, 100000},
             %% Max Payload Size of retained message
-            {max_playload_size, 65536}
+            {max_payload_size, 65536}
         ]},
         %% PubSub
         {pubsub, [
