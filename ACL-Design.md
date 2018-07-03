@@ -50,9 +50,9 @@ Topic       :: string()
 
 {allow, {client, "testClient"}, subscribe, ["testTopics/testClient"]}.
 
-{allow, all, subscribe, ["clients/$c"]}.
+{allow, all, subscribe, ["clients/%c"]}.
 
-{allow, all, pubsub, ["users/$u/#"]}.
+{allow, all, pubsub, ["users/%u/#"]}.
 
 {deny, all, subscribe, ["$SYS/#", {eq, "#"}]}.
 
