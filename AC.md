@@ -1,0 +1,1 @@
+{allow, {user, "dashboard"}, subscribe, ["$SYS/#"]}.
