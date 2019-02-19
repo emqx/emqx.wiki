@@ -2,7 +2,7 @@
 
 All configuration files in 'etc/' folder include:
 
-     File   | Description
+File | Description
 ------------|-------------
 etc/vm.args | Erlang Node Arguments
 etc/emqttd.config | emqttd Broker Configuration
