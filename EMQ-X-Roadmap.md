@@ -37,7 +37,7 @@
 
 + [ ] Optimizer
     - [ ] Plug-ins should not affect the operation of core modules, such as causing **emqx** crash
-    - [ ] Clearer log format
+    - [ ] More clear log format
     - [ ] Improve the **shared subscription** performance
     - [ ] Protocol processing and message routing module splitting to improve the scalability and stability of the system
     - [ ] More **Rule Engine** SQL syntax
