@@ -9,3 +9,5 @@
 * **[Commands](http://docs.emqtt.com/en/latest/commands.html)**
 * **[Plugins](http://docs.emqtt.com/en/latest/plugins.html)**
 * **[Tuning Guide](http://docs.emqtt.com/en/latest/tune.html)**
+* **[Roadmap](https://github.com/emqx/emqx/wiki/EMQ-X-v4.0-Roadmap
+)**
