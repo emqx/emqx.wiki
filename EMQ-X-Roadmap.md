@@ -70,7 +70,7 @@
     
     + [ ] **emqx-auth-http** supports JSON request body
     
-    + [ ] More system topics, for example: `$sys/broker/load/messages/sent/+`, the `+` can be 1min, 5min, 15min, refer to mosquito
+    + [ ] More system topics, for example: `$SYS/broker/load/messages/sent/+`, the `+` can be 1min, 5min, 15min, refer to mosquito
     
     + [ ] **emqx-auth-redis** supports cluster mode
     
