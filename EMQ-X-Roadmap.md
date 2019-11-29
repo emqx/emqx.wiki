@@ -40,7 +40,7 @@
     - [ ] Clearer log format
     - [ ] Improve the **shared subscription** performance
     - [ ] Protocol processing and message routing module splitting to improve the scalability and stability of the system
-    - [ ] More **Rule Engint** SQL syntax
+    - [ ] More **Rule Engine** SQL syntax
     
 + [ ] Bug Fix
     
@@ -76,6 +76,6 @@
     
     + [ ] Support track on dashboard
     
-    + [ ] Integration scheme of **emqx edge** and [Kuiper](https://github.com/emqx/kuiper)
+    + [ ] Integration of EMQ X Edge and [Kuiper](https://github.com/emqx/kuiper)
     
         
