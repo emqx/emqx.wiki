@@ -1,5 +1,3 @@
-# EMQ X v4.0 Roadmap
-
 ## EMQ X v4.0
 
 + [x] Optimizer
