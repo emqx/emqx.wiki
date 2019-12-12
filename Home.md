@@ -8,9 +8,9 @@ emqx is fully open source and licensed under the Apache Version 2.0. emqx implem
 ![emqx](https://docs.emqx.io/static/images/logo.svg)
 --
 
-The emqttd project provides a scalable, enterprise grade, extensible open-source MQTT broker for IoT, M2M, Smart Hardware, Mobile Messaging and HTML5 Web Messaging Applications.
+The emqx project provides a scalable, enterprise grade, extensible open-source MQTT broker for IoT, M2M, Smart Hardware, Mobile Messaging and HTML5 Web Messaging Applications.
 
-Sensors, Mobiles, Web Browsers and Application Servers could be connected by emqttd brokers with asynchronous PUBSUB MQTT messages.
+Sensors, Mobiles, Web Browsers and Application Servers could be connected by emqx brokers with asynchronous PUBSUB MQTT messages.
 
 ## Erlang MQTT Broker's Documentation
 
@@ -33,7 +33,7 @@ Sensors, Mobiles, Web Browsers and Application Servers could be connected by emq
   * [Installing From Source](https://docs.emqx.io/broker/v3/en/install.html#installing-from-source)
   * [TCP Ports Used](https://docs.emqx.io/broker/v3/en/install.html#tcp-ports-used)
   * [Quick Setup](https://docs.emqx.io/broker/v3/en/install.html#quick-setup)
-  * [/etc/init.d/emqttd](https://docs.emqx.io/broker/v3/en/install.html#etc-init-d-emqttd)
+  * [/etc/init.d/emqx](https://docs.emqx.io/broker/v3/en/install.html#etc-init-d-emqx)
 
 * **[Configuration](https://docs.emqx.io/broker/v3/en/config.html)**
   * [EMQ 2.0 Config Syntax](https://docs.emqx.io/broker/v3/en/config.html#emq-2-0-config-syntax)
@@ -139,7 +139,7 @@ Sensors, Mobiles, Web Browsers and Application Servers could be connected by emq
   * [Erlang VM Tuning](https://docs.emqx.io/broker/v3/en/tune.html#erlang-vm-tuning)
   * [The EMQ Broker](https://docs.emqx.io/broker/v3/en/tune.html#the-emq-broker)
   * [Client Machine](https://docs.emqx.io/broker/v3/en/tune.html#client-machine)
-  * [emqtt_benchmark](https://docs.emqx.io/broker/v3/en/tune.html#emqtt-benchmark)
+  * [emqtt-bench](https://docs.emqx.io/broker/v3/en/tune.html#emqtt-benchmark)
 
 ## Benchmark
 
