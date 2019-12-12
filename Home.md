@@ -1,11 +1,11 @@
 # **Welcome to the Erlang MQTT Broker's wiki!**
 
-emqttd(Erlang MQTT Broker) is a massively scalable and clusterable MQTT V3.1/V3.1.1 broker written in Erlang/OTP.
+emqx(Erlang MQTT Broker) is a massively scalable and clusterable MQTT V3.1/V3.1.1 broker written in Erlang/OTP.
 
-emqttd is fully open source and licensed under the Apache Version 2.0. emqttd implements both MQTT V3.1 and V3.1.1 protocol specifications, and supports WebSocket, STOMP, SockJS, CoAP and MQTT-SN at the same time.
+emqx is fully open source and licensed under the Apache Version 2.0. emqx implements both MQTT V3.1、V3.1.1 and V5.0 protocol specifications, and supports WebSocket, STOMP, SockJS, CoAP and MQTT-SN at the same time.
 
 --
-![emqttd](http://emqtt.io/static/img/overview.png)
+![emqx](https://docs.emqx.io/static/images/logo.svg)
 --
 
 The emqttd project provides a scalable, enterprise grade, extensible open-source MQTT broker for IoT, M2M, Smart Hardware, Mobile Messaging and HTML5 Web Messaging Applications.
@@ -14,132 +14,132 @@ Sensors, Mobiles, Web Browsers and Application Servers could be connected by emq
 
 ## Erlang MQTT Broker's Documentation
 
-* **[Get Started](http://docs.emqtt.com/en/latest/getstarted.html)**
-  * [Overview](http://docs.emqtt.com/en/latest/getstarted.html#overview)
-  * [Features](http://docs.emqtt.com/en/latest/getstarted.html#features)
-  * [Quick Start](http://docs.emqtt.com/en/latest/getstarted.html#quick-start)
-  * [Web Dashboard](http://docs.emqtt.com/en/latest/getstarted.html#web-dashboard)
-  * [Plugins](http://docs.emqtt.com/en/latest/getstarted.html#plugins)
-  * [One Million Connections](http://docs.emqtt.com/en/latest/getstarted.html#one-million-connections)
-  * [MQTT Client Libraries](http://docs.emqtt.com/en/latest/getstarted.html#mqtt-client-libraries)
+* **[Get Started](https://docs.emqx.io/broker/v3/en/getstarted.html)**
+  * [Overview](https://docs.emqx.io/broker/v3/en/getstarted.html#overview)
+  * [Features](https://docs.emqx.io/broker/v3/en/getstarted.html#features)
+  * [Quick Start](https://docs.emqx.io/broker/v3/en/getstarted.html#quick-start)
+  * [Web Dashboard](https://docs.emqx.io/broker/v3/en/getstarted.html#web-dashboard)
+  * [Plugins](https://docs.emqx.io/broker/v3/en/getstarted.html#plugins)
+  * [One Million Connections](https://docs.emqx.io/broker/v3/en/getstarted.html#one-million-connections)
+  * [MQTT Client Libraries](https://docs.emqx.io/broker/v3/en/getstarted.html#mqtt-client-libraries)
 
-* **[Installation](http://docs.emqtt.com/en/latest/install.html)**
-  * [Download Packages](http://docs.emqtt.com/en/latest/install.html#download-packages)
-  * [Installing on Linux](http://docs.emqtt.com/en/latest/install.html#installing-on-linux)
-  * [Installing on FreeBSD](http://docs.emqtt.com/en/latest/install.html#installing-on-freebsd)
-  * [Installing on Mac OS X](http://docs.emqtt.com/en/latest/install.html#installing-on-mac-os-x)
-  * [Installing on Windows](http://docs.emqtt.com/en/latest/install.html#installing-on-windows)
-  * [Install via Docker Image](http://docs.emqtt.com/en/latest/install.html#install-via-docker-image)
-  * [Installing From Source](http://docs.emqtt.com/en/latest/install.html#installing-from-source)
-  * [TCP Ports Used](http://docs.emqtt.com/en/latest/install.html#tcp-ports-used)
-  * [Quick Setup](http://docs.emqtt.com/en/latest/install.html#quick-setup)
-  * [/etc/init.d/emqttd](http://docs.emqtt.com/en/latest/install.html#etc-init-d-emqttd)
+* **[Installation](https://docs.emqx.io/broker/v3/en/install.html)**
+  * [Download Packages](https://docs.emqx.io/broker/v3/en/install.html#download-packages)
+  * [Installing on Linux](https://docs.emqx.io/broker/v3/en/install.html#installing-on-linux)
+  * [Installing on FreeBSD](https://docs.emqx.io/broker/v3/en/install.html#installing-on-freebsd)
+  * [Installing on Mac OS X](https://docs.emqx.io/broker/v3/en/install.html#installing-on-mac-os-x)
+  * [Installing on Windows](https://docs.emqx.io/broker/v3/en/install.html#installing-on-windows)
+  * [Install via Docker Image](https://docs.emqx.io/broker/v3/en/install.html#install-via-docker-image)
+  * [Installing From Source](https://docs.emqx.io/broker/v3/en/install.html#installing-from-source)
+  * [TCP Ports Used](https://docs.emqx.io/broker/v3/en/install.html#tcp-ports-used)
+  * [Quick Setup](https://docs.emqx.io/broker/v3/en/install.html#quick-setup)
+  * [/etc/init.d/emqttd](https://docs.emqx.io/broker/v3/en/install.html#etc-init-d-emqttd)
 
-* **[Configuration](http://docs.emqtt.com/en/latest/config.html)**
-  * [EMQ 2.0 Config Syntax](http://docs.emqtt.com/en/latest/config.html#emq-2-0-config-syntax)
-  * [OS Environment Variables](http://docs.emqtt.com/en/latest/config.html#os-environment-variables)
-  * [EMQ Node and Cookie](http://docs.emqtt.com/en/latest/config.html#emq-node-and-cookie)
-  * [Erlang VM Arguments](http://docs.emqtt.com/en/latest/config.html#erlang-vm-arguments)
-  * [Log Level and File](http://docs.emqtt.com/en/latest/config.html#log-level-and-file)
-  * [MQTT Protocol Parameters](http://docs.emqtt.com/en/latest/config.html#mqtt-protocol-parameters)
-  * [Allow Anonymous and ACL File](http://docs.emqtt.com/en/latest/config.html#allow-anonymous-and-acl-file)
-  * [MQTT Session Parameters](http://docs.emqtt.com/en/latest/config.html#mqtt-session-parameters)
-  * [MQTT Message Queue](http://docs.emqtt.com/en/latest/config.html#mqtt-message-queue)
-  * [Sys Interval of Broker](http://docs.emqtt.com/en/latest/config.html#sys-interval-of-broker)
-  * [PubSub Parameters](http://docs.emqtt.com/en/latest/config.html#pubsub-parameters)
-  * [MQTT Bridge Parameters](http://docs.emqtt.com/en/latest/config.html#mqtt-bridge-parameters)
-  * [Plugins' Etc Folder](http://docs.emqtt.com/en/latest/config.html#plugins-etc-folder)
-  * [MQTT Listeners](http://docs.emqtt.com/en/latest/config.html#mqtt-listeners)
-  * [System Monitor](http://docs.emqtt.com/en/latest/config.html#system-monitor)
-  * [Plugin Configuration Files](http://docs.emqtt.com/en/latest/config.html#plugin-configuration-files)
+* **[Configuration](https://docs.emqx.io/broker/v3/en/config.html)**
+  * [EMQ 2.0 Config Syntax](https://docs.emqx.io/broker/v3/en/config.html#emq-2-0-config-syntax)
+  * [OS Environment Variables](https://docs.emqx.io/broker/v3/en/config.html#os-environment-variables)
+  * [EMQ Node and Cookie](https://docs.emqx.io/broker/v3/en/config.html#emq-node-and-cookie)
+  * [Erlang VM Arguments](https://docs.emqx.io/broker/v3/en/config.html#erlang-vm-arguments)
+  * [Log Level and File](https://docs.emqx.io/broker/v3/en/config.html#log-level-and-file)
+  * [MQTT Protocol Parameters](https://docs.emqx.io/broker/v3/en/config.html#mqtt-protocol-parameters)
+  * [Allow Anonymous and ACL File](https://docs.emqx.io/broker/v3/en/config.html#allow-anonymous-and-acl-file)
+  * [MQTT Session Parameters](https://docs.emqx.io/broker/v3/en/config.html#mqtt-session-parameters)
+  * [MQTT Message Queue](https://docs.emqx.io/broker/v3/en/config.html#mqtt-message-queue)
+  * [Sys Interval of Broker](https://docs.emqx.io/broker/v3/en/config.html#sys-interval-of-broker)
+  * [PubSub Parameters](https://docs.emqx.io/broker/v3/en/config.html#pubsub-parameters)
+  * [MQTT Bridge Parameters](https://docs.emqx.io/broker/v3/en/config.html#mqtt-bridge-parameters)
+  * [Plugins' Etc Folder](https://docs.emqx.io/broker/v3/en/config.html#plugins-etc-folder)
+  * [MQTT Listeners](https://docs.emqx.io/broker/v3/en/config.html#mqtt-listeners)
+  * [System Monitor](https://docs.emqx.io/broker/v3/en/config.html#system-monitor)
+  * [Plugin Configuration Files](https://docs.emqx.io/broker/v3/en/config.html#plugin-configuration-files)
 
-* **[Clustering](http://docs.emqtt.com/en/latest/cluster.html)**
-  * [Distributed Erlang/OTP](http://docs.emqtt.com/en/latest/cluster.html#distributed-erlang-otp)
-  * [Cluster Design](http://docs.emqtt.com/en/latest/cluster.html#cluster-design)
-  * [Cluster Setup](http://docs.emqtt.com/en/latest/cluster.html#cluster-setup)
-  * [Session across Nodes](http://docs.emqtt.com/en/latest/cluster.html#session-across-nodes)
-  * [The Firewall](http://docs.emqtt.com/en/latest/cluster.html#the-firewall)
-  * [Network Partitions](http://docs.emqtt.com/en/latest/cluster.html#network-partitions)
-  * [Consistent Hash and DHT](http://docs.emqtt.com/en/latest/cluster.html#consistent-hash-and-dht)
+* **[Clustering](https://docs.emqx.io/broker/v3/en/cluster.html)**
+  * [Distributed Erlang/OTP](https://docs.emqx.io/broker/v3/en/cluster.html#distributed-erlang-otp)
+  * [Cluster Design](https://docs.emqx.io/broker/v3/en/cluster.html#cluster-design)
+  * [Cluster Setup](https://docs.emqx.io/broker/v3/en/cluster.html#cluster-setup)
+  * [Session across Nodes](https://docs.emqx.io/broker/v3/en/cluster.html#session-across-nodes)
+  * [The Firewall](https://docs.emqx.io/broker/v3/en/cluster.html#the-firewall)
+  * [Network Partitions](https://docs.emqx.io/broker/v3/en/cluster.html#network-partitions)
+  * [Consistent Hash and DHT](https://docs.emqx.io/broker/v3/en/cluster.html#consistent-hash-and-dht)
 
-* **[Bridge](http://docs.emqtt.com/en/latest/bridge.html)**
-  * [EMQ Node Bridge](http://docs.emqtt.com/en/latest/bridge.html#emq-node-bridge)
-  * [EMQ Bridge CLI](http://docs.emqtt.com/en/latest/bridge.html#emq-bridge-cli)
-  * [mosquitto Bridge](http://docs.emqtt.com/en/latest/bridge.html#mosquitto-bridge)
-  * [rsmb Bridge](http://docs.emqtt.com/en/latest/bridge.html#rsmb-bridge)
+* **[Bridge](https://docs.emqx.io/broker/v3/en/bridge.html)**
+  * [EMQ Node Bridge](https://docs.emqx.io/broker/v3/en/bridge.html#emq-node-bridge)
+  * [EMQ Bridge CLI](https://docs.emqx.io/broker/v3/en/bridge.html#emq-bridge-cli)
+  * [mosquitto Bridge](https://docs.emqx.io/broker/v3/en/bridge.html#mosquitto-bridge)
+  * [rsmb Bridge](https://docs.emqx.io/broker/v3/en/bridge.html#rsmb-bridge)
 
-* **[User Guide](http://docs.emqtt.com/en/latest/guide.html)**
-  * [Authentication](http://docs.emqtt.com/en/latest/guide.html#authentication)
-  * [Allow Anonymous](http://docs.emqtt.com/en/latest/guide.html#allow-anonymous)
-  * [ACL](http://docs.emqtt.com/en/latest/guide.html#acl)
-  * [MQTT Publish/Subscribe](http://docs.emqtt.com/en/latest/guide.html#mqtt-publish-subscribe)
-  * [HTTP Publish API](http://docs.emqtt.com/en/latest/guide.html#http-publish-api)
-  * [MQTT Over WebSocket](http://docs.emqtt.com/en/latest/guide.html#mqtt-over-websocket)
-  * [$SYS Topics](http://docs.emqtt.com/en/latest/guide.html#sys-topics)
-  * [Trace](http://docs.emqtt.com/en/latest/guide.html#trace)
+* **[User Guide](https://docs.emqx.io/broker/v3/en/guide.html)**
+  * [Authentication](https://docs.emqx.io/broker/v3/en/guide.html#authentication)
+  * [Allow Anonymous](https://docs.emqx.io/broker/v3/en/guide.html#allow-anonymous)
+  * [ACL](https://docs.emqx.io/broker/v3/en/guide.html#acl)
+  * [MQTT Publish/Subscribe](https://docs.emqx.io/broker/v3/en/guide.html#mqtt-publish-subscribe)
+  * [HTTP Publish API](https://docs.emqx.io/broker/v3/en/guide.html#http-publish-api)
+  * [MQTT Over WebSocket](https://docs.emqx.io/broker/v3/en/guide.html#mqtt-over-websocket)
+  * [$SYS Topics](https://docs.emqx.io/broker/v3/en/guide.html#sys-topics)
+  * [Trace](https://docs.emqx.io/broker/v3/en/guide.html#trace)
 
-* **[Advanced](http://docs.emqtt.com/en/latest/advanced.html)**
-  * [Local Subscription](http://docs.emqtt.com/en/latest/advanced.html#local-subscription)
-  * [Shared Subscription](http://docs.emqtt.com/en/latest/advanced.html#shared-subscription)
+* **[Advanced](https://docs.emqx.io/broker/v3/en/advanced.html)**
+  * [Local Subscription](https://docs.emqx.io/broker/v3/en/advanced.html#local-subscription)
+  * [Shared Subscription](https://docs.emqx.io/broker/v3/en/advanced.html#shared-subscription)
 
-* **[Design](http://docs.emqtt.com/en/latest/design.html)**
-  * [Architecture](http://docs.emqtt.com/en/latest/design.html#architecture)
-  * [Connection Layer](http://docs.emqtt.com/en/latest/design.html#connection-layer)
-  * [Session Layer](http://docs.emqtt.com/en/latest/design.html#session-layer)
-  * [PubSub Layer](http://docs.emqtt.com/en/latest/design.html#pubsub-layer)
-  * [Routing Layer](http://docs.emqtt.com/en/latest/design.html#routing-layer)
-  * [Authentication and ACL](http://docs.emqtt.com/en/latest/design.html#authentication-and-acl)
-  * [Hooks Design](http://docs.emqtt.com/en/latest/design.html#hooks-design)
-  * [Plugin Design](http://docs.emqtt.com/en/latest/design.html#plugin-design)
-  * [Mnesia/ETS Tables](http://docs.emqtt.com/en/latest/design.html#mnesia-ets-tables)
+* **[Design](https://docs.emqx.io/broker/v3/en/design.html)**
+  * [Architecture](https://docs.emqx.io/broker/v3/en/design.html#architecture)
+  * [Connection Layer](https://docs.emqx.io/broker/v3/en/design.html#connection-layer)
+  * [Session Layer](https://docs.emqx.io/broker/v3/en/design.html#session-layer)
+  * [PubSub Layer](https://docs.emqx.io/broker/v3/en/design.html#pubsub-layer)
+  * [Routing Layer](https://docs.emqx.io/broker/v3/en/design.html#routing-layer)
+  * [Authentication and ACL](https://docs.emqx.io/broker/v3/en/design.html#authentication-and-acl)
+  * [Hooks Design](https://docs.emqx.io/broker/v3/en/design.html#hooks-design)
+  * [Plugin Design](https://docs.emqx.io/broker/v3/en/design.html#plugin-design)
+  * [Mnesia/ETS Tables](https://docs.emqx.io/broker/v3/en/design.html#mnesia-ets-tables)
 
-* **[Commands](http://docs.emqtt.com/en/latest/commands.html)**
-  * [status](http://docs.emqtt.com/en/latest/commands.html#status)
-  * [broker](http://docs.emqtt.com/en/latest/commands.html#broker)
-  * [cluster](http://docs.emqtt.com/en/latest/commands.html#cluster)
-  * [clients](http://docs.emqtt.com/en/latest/commands.html#clients)
-  * [sessions](http://docs.emqtt.com/en/latest/commands.html#sessions)
-  * [routes](http://docs.emqtt.com/en/latest/commands.html#routes)
-  * [topics](http://docs.emqtt.com/en/latest/commands.html#topics)
-  * [subscriptions](http://docs.emqtt.com/en/latest/commands.html#subscriptions)
-  * [plugins](http://docs.emqtt.com/en/latest/commands.html#plugins)
-  * [bridges](http://docs.emqtt.com/en/latest/commands.html#bridges)
-  * [vm](http://docs.emqtt.com/en/latest/commands.html#vm)
-  * [trace](http://docs.emqtt.com/en/latest/commands.html#trace)
-  * [listeners](http://docs.emqtt.com/en/latest/commands.html#listeners)
-  * [mnesia](http://docs.emqtt.com/en/latest/commands.html#mnesia)
-  * [admins](http://docs.emqtt.com/en/latest/commands.html#admins)
+* **[Commands](https://docs.emqx.io/broker/v3/en/commands.html)**
+  * [status](https://docs.emqx.io/broker/v3/en/commands.html#status)
+  * [broker](https://docs.emqx.io/broker/v3/en/commands.html#broker)
+  * [cluster](https://docs.emqx.io/broker/v3/en/commands.html#cluster)
+  * [clients](https://docs.emqx.io/broker/v3/en/commands.html#clients)
+  * [sessions](https://docs.emqx.io/broker/v3/en/commands.html#sessions)
+  * [routes](https://docs.emqx.io/broker/v3/en/commands.html#routes)
+  * [topics](https://docs.emqx.io/broker/v3/en/commands.html#topics)
+  * [subscriptions](https://docs.emqx.io/broker/v3/en/commands.html#subscriptions)
+  * [plugins](https://docs.emqx.io/broker/v3/en/commands.html#plugins)
+  * [bridges](https://docs.emqx.io/broker/v3/en/commands.html#bridges)
+  * [vm](https://docs.emqx.io/broker/v3/en/commands.html#vm)
+  * [trace](https://docs.emqx.io/broker/v3/en/commands.html#trace)
+  * [listeners](https://docs.emqx.io/broker/v3/en/commands.html#listeners)
+  * [mnesia](https://docs.emqx.io/broker/v3/en/commands.html#mnesia)
+  * [admins](https://docs.emqx.io/broker/v3/en/commands.html#admins)
 
-* **[Plugins](http://docs.emqtt.com/en/latest/plugins.html)**
-  * [emq_plugin_template - Template Plugin](http://docs.emqtt.com/en/latest/plugins.html#emq-plugin-template-template-plugin)
-  * [emq_auth_clientid - ClientID Auth Plugin](http://docs.emqtt.com/en/latest/plugins.html#emq-auth-clientid-clientid-auth-plugin)
-  * [emq_auth_username - Username Auth Plugin](http://docs.emqtt.com/en/latest/plugins.html#emq-auth-username-username-auth-plugin)
-  * [emq_dashboard - Dashboard Plugin](http://docs.emqtt.com/en/latest/plugins.html#emq-dashboard-dashboard-plugin)
-  * [emq_auth_ldap: LDAP Auth Plugin](http://docs.emqtt.com/en/latest/plugins.html#emq-auth-ldap-ldap-auth-plugin)
-  * [emq_auth_http - HTTP Auth/ACL Plugin](http://docs.emqtt.com/en/latest/plugins.html#emq-auth-http-http-auth-acl-plugin)
-  * [emq_auth_mysql - MySQL Auth/ACL Plugin](http://docs.emqtt.com/en/latest/plugins.html#emq-auth-mysql-mysql-auth-acl-plugin)
-  * [emq_auth_pgsql - PostgreSQL Auth/ACL Plugin](http://docs.emqtt.com/en/latest/plugins.html#emq-auth-pgsql-postgresql-auth-acl-plugin)
-  * [emq_auth_redis - Redis Auth/ACL Plugin](http://docs.emqtt.com/en/latest/plugins.html#emq-auth-redis-redis-auth-acl-plugin)
-  * [emq_auth_mongo - MongoDB Auth/ACL Plugin](http://docs.emqtt.com/en/latest/plugins.html#emq-auth-mongo-mongodb-auth-acl-plugin)
-  * [emq_mod_presence - Presence Module](http://docs.emqtt.com/en/latest/plugins.html#emq-mod-presence-presence-module)
-  * [emq_mod_retainer - Retainer Module](http://docs.emqtt.com/en/latest/plugins.html#emq-mod-retainer-retainer-module)
-  * [emq_mod_subscription - Subscription Module](http://docs.emqtt.com/en/latest/plugins.html#emq-mod-subscription-subscription-module)
-  * [emq_mod_rewrite - Topic Rewrite Module](http://docs.emqtt.com/en/latest/plugins.html#emq-mod-rewrite-topic-rewrite-module)
-  * [emq_coap: CoAP Protocol Plugin](http://docs.emqtt.com/en/latest/plugins.html#emq-coap-coap-protocol-plugin)
-  * [emq_sn: MQTT-SN Protocol](http://docs.emqtt.com/en/latest/plugins.html#emq-sn-mqtt-sn-protocol)
-  * [emq_stomp - STOMP Protocol](http://docs.emqtt.com/en/latest/plugins.html#emq-stomp-stomp-protocol)
-  * [emq_sockjs - STOMP/SockJS Plugin](http://docs.emqtt.com/en/latest/plugins.html#emq-sockjs-stomp-sockjs-plugin)
-  * [emq_recon - Recon Plugin](http://docs.emqtt.com/en/latest/plugins.html#emq-recon-recon-plugin)
-  * [emq_reloader - Reloader Plugin](http://docs.emqtt.com/en/latest/plugins.html#emq-reloader-reloader-plugin)
-  * [Plugin Development Guide](http://docs.emqtt.com/en/latest/plugins.html#plugin-development-guide)
+* **[Plugins](https://docs.emqx.io/broker/v3/en/plugins.html)**
+  * [emq_plugin_template - Template Plugin](https://docs.emqx.io/broker/v3/en/plugins.html#emq-plugin-template-template-plugin)
+  * [emq_auth_clientid - ClientID Auth Plugin](https://docs.emqx.io/broker/v3/en/plugins.html#emq-auth-clientid-clientid-auth-plugin)
+  * [emq_auth_username - Username Auth Plugin](https://docs.emqx.io/broker/v3/en/plugins.html#emq-auth-username-username-auth-plugin)
+  * [emq_dashboard - Dashboard Plugin](https://docs.emqx.io/broker/v3/en/plugins.html#emq-dashboard-dashboard-plugin)
+  * [emq_auth_ldap: LDAP Auth Plugin](https://docs.emqx.io/broker/v3/en/plugins.html#emq-auth-ldap-ldap-auth-plugin)
+  * [emq_auth_http - HTTP Auth/ACL Plugin](https://docs.emqx.io/broker/v3/en/plugins.html#emq-auth-http-http-auth-acl-plugin)
+  * [emq_auth_mysql - MySQL Auth/ACL Plugin](https://docs.emqx.io/broker/v3/en/plugins.html#emq-auth-mysql-mysql-auth-acl-plugin)
+  * [emq_auth_pgsql - PostgreSQL Auth/ACL Plugin](https://docs.emqx.io/broker/v3/en/plugins.html#emq-auth-pgsql-postgresql-auth-acl-plugin)
+  * [emq_auth_redis - Redis Auth/ACL Plugin](https://docs.emqx.io/broker/v3/en/plugins.html#emq-auth-redis-redis-auth-acl-plugin)
+  * [emq_auth_mongo - MongoDB Auth/ACL Plugin](https://docs.emqx.io/broker/v3/en/plugins.html#emq-auth-mongo-mongodb-auth-acl-plugin)
+  * [emq_mod_presence - Presence Module](https://docs.emqx.io/broker/v3/en/plugins.html#emq-mod-presence-presence-module)
+  * [emq_mod_retainer - Retainer Module](https://docs.emqx.io/broker/v3/en/plugins.html#emq-mod-retainer-retainer-module)
+  * [emq_mod_subscription - Subscription Module](https://docs.emqx.io/broker/v3/en/plugins.html#emq-mod-subscription-subscription-module)
+  * [emq_mod_rewrite - Topic Rewrite Module](https://docs.emqx.io/broker/v3/en/plugins.html#emq-mod-rewrite-topic-rewrite-module)
+  * [emq_coap: CoAP Protocol Plugin](https://docs.emqx.io/broker/v3/en/plugins.html#emq-coap-coap-protocol-plugin)
+  * [emq_sn: MQTT-SN Protocol](https://docs.emqx.io/broker/v3/en/plugins.html#emq-sn-mqtt-sn-protocol)
+  * [emq_stomp - STOMP Protocol](https://docs.emqx.io/broker/v3/en/plugins.html#emq-stomp-stomp-protocol)
+  * [emq_sockjs - STOMP/SockJS Plugin](https://docs.emqx.io/broker/v3/en/plugins.html#emq-sockjs-stomp-sockjs-plugin)
+  * [emq_recon - Recon Plugin](https://docs.emqx.io/broker/v3/en/plugins.html#emq-recon-recon-plugin)
+  * [emq_reloader - Reloader Plugin](https://docs.emqx.io/broker/v3/en/plugins.html#emq-reloader-reloader-plugin)
+  * [Plugin Development Guide](https://docs.emqx.io/broker/v3/en/plugins.html#plugin-development-guide)
 
-* **[Tuning Guide](http://docs.emqtt.com/en/latest/tune.html)**
-  * [Linux Kernel Tuning](http://docs.emqtt.com/en/latest/tune.html#linux-kernel-tuning)
-  * [Network Tuning](http://docs.emqtt.com/en/latest/tune.html#network-tuning)
-  * [Erlang VM Tuning](http://docs.emqtt.com/en/latest/tune.html#erlang-vm-tuning)
-  * [The EMQ Broker](http://docs.emqtt.com/en/latest/tune.html#the-emq-broker)
-  * [Client Machine](http://docs.emqtt.com/en/latest/tune.html#client-machine)
-  * [emqtt_benchmark](http://docs.emqtt.com/en/latest/tune.html#emqtt-benchmark)
+* **[Tuning Guide](https://docs.emqx.io/broker/v3/en/tune.html)**
+  * [Linux Kernel Tuning](https://docs.emqx.io/broker/v3/en/tune.html#linux-kernel-tuning)
+  * [Network Tuning](https://docs.emqx.io/broker/v3/en/tune.html#network-tuning)
+  * [Erlang VM Tuning](https://docs.emqx.io/broker/v3/en/tune.html#erlang-vm-tuning)
+  * [The EMQ Broker](https://docs.emqx.io/broker/v3/en/tune.html#the-emq-broker)
+  * [Client Machine](https://docs.emqx.io/broker/v3/en/tune.html#client-machine)
+  * [emqtt_benchmark](https://docs.emqx.io/broker/v3/en/tune.html#emqtt-benchmark)
 
 ## Benchmark
 
