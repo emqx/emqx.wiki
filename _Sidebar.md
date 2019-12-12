@@ -1,13 +1,14 @@
-* **[Home](https://github.com/emqtt/emqttd/wiki)**
-* **[Get Started](http://docs.emqtt.com/en/latest/getstarted.html)**
-* **[Installation](http://docs.emqtt.com/en/latest/install.html)**
-* **[Configuration](http://docs.emqtt.com/en/latest/config.html)**
-* **[Clustering](http://docs.emqtt.com/en/latest/cluster.html)**
-* **[Bridge](http://docs.emqtt.com/en/latest/bridge.html)**
-* **[User Guide](http://docs.emqtt.com/en/latest/guide.html)**
-* **[Design Guide](http://docs.emqtt.com/en/latest/design.html)**
-* **[Commands](http://docs.emqtt.com/en/latest/commands.html)**
-* **[Plugins](http://docs.emqtt.com/en/latest/plugins.html)**
-* **[Tuning Guide](http://docs.emqtt.com/en/latest/tune.html)**
+* **[Home](https://github.com/emqx/emqx/wiki)**
+* **[Get Started](https://docs.emqx.io/broker/v3/en/getstarted.html)**
+* **[Installation](https://docs.emqx.io/broker/v3/en/install.html)**
+* **[Configuration](https://docs.emqx.io/broker/v3/en/config.html)**
+* **[Clustering](https://docs.emqx.io/broker/v3/en/cluster.html)**
+* **[Bridge](https://docs.emqx.io/broker/v3/en/bridge.html)**
+* **[User Guide](https://docs.emqx.io/broker/v3/en/guide.html)**
+* **[Design Guide](https://docs.emqx.io/broker/v3/en/design.html)**
+* **[Commands](https://docs.emqx.io/broker/v3/en/commands.html)**
+* **[Plugins](https://docs.emqx.io/broker/v3/en/plugins.html)**
+* **[Tuning Guide](https://docs.emqx.io/broker/v3/en/tune.html)**
+* **[Tutorial](https://docs.emqx.io/tutorial/v3/en/)**
 * **[Roadmap](https://github.com/emqx/emqx/wiki/EMQ-X-Roadmap
 )**
